@@ -1,0 +1,5 @@
+Inicio 09_sample_qc: 2026-09-04 23:26:27
+ERRO: Entrada independente ainda ausente: results/07_counts/count_matrix.tsv. Concluir FASTQ -> contagens; a matriz vendor nao pode substitui-la.
+Error in assert_primary_input(root, cfg) : 
+  Entrada independente ainda ausente: results/07_counts/count_matrix.tsv. Concluir FASTQ -> contagens; a matriz vendor nao pode substitui-la.
+Calls: run_stage ... tryCatch -> tryCatchList -> tryCatchOne -> <Anonymous>

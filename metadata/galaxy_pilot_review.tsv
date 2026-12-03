@@ -1,0 +1,14 @@
+item	vendor_value	independent_value	unit	status	reviewer	notes
+sample_id	CKQN8P_1		identifier	PENDING		Conferir identificador em todos os datasets do piloto
+raw_fastq_reads	20298921		reads	PENDING		Inventário integral do FASTQ recebido
+alignment_input_reads	19713741		reads	PENDING		Input Reads do TSV vendor; comparar ao estágio de entrada do alinhador
+mapped_reads	15324591		reads	PENDING		Unique + multi; não comparar apenas uniquely mapped
+mapping_rate	77.7355804765823		percent	PENDING		Denominador vendor: 19713741, não a soma das categorias do CSV
+dedup_mapped_reads	8190609		reads	PENDING		Conferir se o output independente mede reads ou registros de alinhamento
+featurecounts_assigned	7157816		assignment_records	PENDING		Não equiparar à soma das contagens fracionárias
+umi_suffix	14		nt	PENDING		Sufixo depois de underscore; observação vendor amostral, não extração de sequência
+vendor_sense	87.34		percent	PENDING		Guardar classes brutas do Infer Experiment independente
+vendor_antisense	4.60		percent	PENDING		Usar para expectativa, não definir -s automaticamente
+featurecounts_strand	TO_CONFIRM		option_0_1_2	PENDING		Preencher após RSeQC independente
+gene_count_concordance	CKQN8P_1_count		gene_id_join	PENDING		Comparar contagens vendor por gene_id, com frações; ERCC separado
+pilot_decision			decision	PENDING		Investigar discrepâncias; não aprovar somente por correlação alta

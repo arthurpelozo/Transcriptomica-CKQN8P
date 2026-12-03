@@ -1,0 +1,2 @@
+source	matrix_md5	annotation_md5	sample_manifest_md5	assembly	gtf_release	umi_deduplicated
+independent_fastq	93d803b725e07ac81d8eacea37be3af4	b89c24c8d92b4207806e38c1e6f91db4	1abca2f662d8884b5d02a27e25c90ae0	SYNTHETIC	SYNTHETIC	true

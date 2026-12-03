@@ -1,0 +1,21 @@
+# --- Dados grandes: não cabem no GitHub (limite de 100 MB por arquivo). Ver README. ---
+Raw_Data/**/*.fastq.gz
+Raw_Data/**/*.bam
+Raw_Data/**/*.bam.bai
+Raw_Data/**/*.bam.csi
+reference/*.fa
+reference/*.fa.fai
+reference/GRCr8_Ensembl114_ERCC.gtf
+reference/sources/*.fa.gz
+
+# --- Bibliotecas de R instaladas (reproduzíveis pelo renv.lock) ---
+archive/local_pipeline/env/library/
+
+# --- Arquivos temporários e do sistema ---
+.Rhistory
+.RData
+.Rproj.user/
+desktop.ini
+Thumbs.db
+analise_Rstudio/planilha_vias_genes/tmp/
+artigo_overleaf.zip

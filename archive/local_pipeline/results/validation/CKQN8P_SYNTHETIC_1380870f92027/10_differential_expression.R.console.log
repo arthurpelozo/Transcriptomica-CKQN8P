@@ -1,0 +1,7 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Inicio 10_edger: 2026-09-04 23:27:42 UTC
+Concluido: C:/Users/arthu/Downloads/Biofísica_lab_Transcriptômica/results/validation/CKQN8P_SYNTHETIC_1380870f92027/results/10_edger/synthetic

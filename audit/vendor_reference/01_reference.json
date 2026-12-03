@@ -1,0 +1,29 @@
+{
+  "stage": "01_reference",
+  "run_id": "reference_verified",
+  "command": [
+    "scripts/01_reference_audit.py",
+    "--run-id",
+    "reference_verified"
+  ],
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "git_commit": "NOT_A_GIT_REPOSITORY_OR_NO_COMMIT",
+  "started_utc": "2026-09-04T23:26:01.923127+00:00",
+  "inputs": {
+    "config/analysis.yaml": "bd5b362427e413946efdcc13bd8928a159c2dbfadeb0b3fe13d97d63511b554c",
+    "config/contrasts.tsv": "9829acd56812b007d06767f8d20e713d80c436aeb4347701fb25f145cc3c985c",
+    "config/reference_candidate_GRCr8.tsv": "9abc5d65f6c38d81c6607627c056ec4238afb25c7d2fc1a01adcc4599c2fdade",
+    "config/samples.tsv": "20851b407c2bc0d0f112075c0980dd56d204e504d94c1e259ac7a4e374bd2df2",
+    "metadata/count_provenance.template.tsv": "e5c4e244f8ce84e1ee05914048f197426038896cd41dd339ae032488a98bfd1a",
+    "metadata/experiment_metadata.yaml": "b44b301431fe6c4dc75beab78fcd5ea753f647316998f38ebae174454b537da2",
+    "metadata/review_status.tsv": "f377e62a99dc9b11ebf421708888fb1fe42858259d45fa0865c3705f401facd4",
+    "scripts/00_inventory.py": "f53eb221331861a0852e365587e229fe1047fd5fda86a4dcb77a52fb0fa85ff0",
+    "scripts/01_reference_audit.py": "a46dd3c9dc93c75abbd8ecee5db0d53c0ba9a75391478e8442e6243ded2ba4bc",
+    "scripts/project_utils.py": "096f95e7a58d9515a3ef5c91902f0de0f1aaf743848ce7d90ce85d624d16cea7",
+    "scripts/08_vendor_benchmark.R": "561051c4e2cf9d94dada29ac48918dc1a5875af6bd260151d4e3f1ea900b89e9",
+    "scripts/09_sample_qc_edger.R": "49ee336411f377e751f41f439319623d182272150062feba31664e38e378021b",
+    "scripts/10_differential_expression.R": "7c2b237b3a8f5ab3e47c2553c871f6684aec40a9ac6e20377410e5cf17a1e205",
+    "scripts/setup_R.R": "64f00867388842b3274e67b912019f1663608c0f403a0421c5fee4d209aed7c2"
+  }
+}

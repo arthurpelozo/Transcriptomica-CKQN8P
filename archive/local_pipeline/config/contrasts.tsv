@@ -1,0 +1,6 @@
+contrast	shCT_CT	shCT_DOX	shBclaf1_CT	shBclaf1_DOX	contrast_formula	positive_direction	negative_direction
+DOX_in_shCT	-1	1	0	0	shCT_DOX - shCT_CT	Maior apos DOX em shCT	Menor apos DOX em shCT
+shBclaf1_minus_shCT_at_CT	-1	0	1	0	shBclaf1_CT - shCT_CT	Maior em shBclaf1_CT	Maior em shCT_CT
+shBclaf1_minus_shCT_at_DOX	0	-1	0	1	shBclaf1_DOX - shCT_DOX	Maior em shBclaf1_DOX	Maior em shCT_DOX
+DOX_in_shBclaf1	0	0	-1	1	shBclaf1_DOX - shBclaf1_CT	Maior apos DOX em shBclaf1	Menor apos DOX em shBclaf1
+interaction_shBclaf1_minus_shCT_DOX_response	1	-1	-1	1	(shBclaf1_DOX - shBclaf1_CT) - (shCT_DOX - shCT_CT)	Resposta a DOX mais positiva ou menos negativa em shBclaf1	Resposta a DOX mais negativa ou menos positiva em shBclaf1

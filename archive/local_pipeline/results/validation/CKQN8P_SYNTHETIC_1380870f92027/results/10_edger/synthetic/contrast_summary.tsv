@@ -1,0 +1,6 @@
+contrast	genes_tested	significant	positive	negative	contrast_formula
+DOX_in_shCT	1200	104	100	4	shCT_DOX - shCT_CT
+shBclaf1_minus_shCT_at_CT	1200	51	50	1	shBclaf1_CT - shCT_CT
+shBclaf1_minus_shCT_at_DOX	1200	162	104	58	shBclaf1_DOX - shCT_DOX
+DOX_in_shBclaf1	1200	105	102	3	shBclaf1_DOX - shBclaf1_CT
+interaction_shBclaf1_minus_shCT_DOX_response	1200	109	56	53	(shBclaf1_DOX - shBclaf1_CT) - (shCT_DOX - shCT_CT)

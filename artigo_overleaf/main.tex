@@ -1,0 +1,202 @@
+% Trabalho final — F590/F690 (IFGW/UNICAMP, 2S2026)
+% Modelo: template IFGW (REVTeX 4.2, formato PRL). Arquivo principal: main.tex
+% Figuras em figuras/ (PDF vetorial), geradas por analise_Rstudio/figuras_artigo/figuras_artigo.R
+
+\documentclass[aps,prl,reprint,superscriptaddress,nofootinbib]{revtex4-2}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{booktabs}
+
+\graphicspath{{figuras/}}
+\newcommand{\shCT}{shCT}
+\newcommand{\shB}{sh\textit{Bclaf1}}
+\newcommand{\lfc}{$\log_2\mathrm{FC}$}
+\newcommand{\topico}[1]{\textit{#1}\ }
+% "e" no lugar de "and" na lista de autores
+\providecommand{\andname}{and}
+\AtBeginDocument{\renewcommand{\andname}{e}}
+
+\begin{document}
+
+\title{Assinatura transcriptômica da resposta à doxorrubicina em cardiomioblastos H9c2 com silenciamento de \textit{Bclaf1}}
+
+\author{Arthur de Melo Pelozo}
+\email[E-mail: ]{a241855@dac.unicamp.br}
+\affiliation{Instituto de Física Gleb Wataghin, Universidade Estadual de Campinas, Campinas, SP, Brasil}
+\affiliation{Laboratório de Física Biológica e Sinalização Celular, Instituto de Biologia, Universidade Estadual de Campinas, Campinas, SP, Brasil}
+
+\author{André Alexandre de Thomaz}
+\email[E-mail: ]{athomaz@unicamp.br}
+\affiliation{Instituto de Física Gleb Wataghin, Universidade Estadual de Campinas, Campinas, SP, Brasil}
+\affiliation{Laboratório de Física Biológica e Sinalização Celular, Instituto de Biologia, Universidade Estadual de Campinas, Campinas, SP, Brasil}
+
+\date{2º semestre de 2026}
+
+\begin{abstract}
+A doxorrubicina (DOX) é um quimioterápico eficaz, mas seu uso é limitado pela toxicidade ao coração, cujos mecanismos ainda não estão esclarecidos. Nossa linha de pesquisa investiga se a BCLAF1, proteína nuclear que participa da resposta ao dano no DNA, modula a resposta de células cardíacas ao fármaco. Para isso, analisamos o transcriptoma de cardiomioblastos H9c2 em um desenho fatorial $2\times2$ (shRNA controle ou contra \textit{Bclaf1}, sem ou com DOX), com 16 amostras de RNA-seq 3$'$. Validamos o processamento reprocessando uma amostra desde as leituras brutas, descrevemos as contagens por um modelo linear generalizado binomial negativo com quase-verossimilhança e testamos cinco contrastes, incluindo a interação entre silenciamento e tratamento; em seguida, avaliamos 1059 vias biológicas com dois métodos de enriquecimento. A DOX altera a expressão de 84 a 85\% dos 12\,232 genes testados, e essa resposta é majoritariamente compartilhada, já que 97,7\% dos genes que respondem nos dois contextos mudam na mesma direção. Sobre essa resposta comum, o silenciamento de \textit{Bclaf1} modula a intensidade de conjuntos específicos de vias: sob DOX, as células sh\textit{Bclaf1} expressam menos genes de matriz extracelular, de adesão pelo eixo integrina--FAK--RHO e do aparato contrátil, e mais genes de tradução e de respiração mitocondrial, diferenças que refletem, em sua maior parte, uma resposta distinta ao tratamento. Esse padrão é consistente entre coleções de vias e métodos de análise, e uma contaminação por micoplasma restrita às células controle é discutida como limitação. Os resultados indicam que a BCLAF1 participa da ligação entre o dano causado pela DOX e a resposta estrutural e mitocondrial da célula e apontam os eixos prioritários para os ensaios funcionais do projeto.
+\end{abstract}
+
+\maketitle
+
+\section{Introdução}
+A doxorrubicina (DOX) é uma antraciclina usada no tratamento de leucemias, linfomas e tumores sólidos. Seu efeito colateral mais grave é a cardiotoxicidade dependente da dose acumulada, que pode evoluir para cardiomiopatia e insuficiência cardíaca anos após o fim do tratamento~\cite{octavia2012,cappetta2017}. O fármaco age intercalando-se no DNA, inibindo a topoisomerase~II e gerando espécies reativas de oxigênio~\cite{octavia2012}. Nos cardiomiócitos, em especial, a ação da DOX sobre a topoisomerase~II$\beta$ produz quebras de fita dupla no DNA e alterações no transcriptoma que comprometem a biogênese mitocondrial e aumentam a produção de espécies reativas de oxigênio, o que leva à insuficiência cardíaca progressiva em camundongos~\cite{zhang2012}. Entender como a célula cardíaca decide, após esse dano, entre sobreviver e acionar os mecanismos de morte celular é, portanto, um passo necessário para buscar estratégias de cardioproteção.
+
+Um dos reguladores dessa decisão é a quinase de adesão focal (FAK), que transmite sinais de integrinas e da matriz extracelular para vias de sobrevivência, motilidade e organização do citoesqueleto~\cite{mitra2005}. Em cardiomiócitos, a FAK protege contra o estresse mecânico~\cite{pereira2014} e também contra a própria DOX, já que camundongos sem FAK no coração são mais sensíveis ao fármaco~\cite{cheng2014}. Outra proteína ligada ao dano no DNA é a BCLAF1 (\textit{BCL2-associated transcription factor 1}), um fator nuclear descrito inicialmente como promotor de apoptose~\cite{kasof1999} e que, mais tarde, se mostrou envolvido na resposta ao dano no DNA e no processamento de RNA mensageiro~\cite{lee2012,vohhodina2017}. É sobre essa proteína que se concentram as análises deste trabalho.
+
+Este trabalho faz parte de um projeto que investiga se a BCLAF1 participa da resposta de células cardíacas à DOX, com atenção especial à sua relação com a sinalização de FAK. O modelo é a linhagem H9c2, derivada de coração embrionário de rato~\cite{kimes1976}, com silenciamento estável de \textit{Bclaf1} por RNA de interferência em grampo curto (shRNA). O cultivo, o silenciamento, o tratamento e o preparo do material foram feitos pelo grupo experimental, e o sequenciamento, por um serviço externo. A contribuição deste trabalho é a análise transcriptômica desse experimento, que compreende a auditoria e a validação independente do processamento, a modelagem estatística da expressão gênica, a análise de vias biológicas com dois métodos, a integração dos resultados em módulos biológicos e a identificação das limitações do desenho.
+
+Do ponto de vista quantitativo, o RNA-seq conta, para cada gene, moléculas de RNA amostradas de uma população de células, de modo que a análise é um problema de inferência estatística em alta dimensão, com cerca de $10^4$ testes e apenas quatro réplicas por condição. Nas seções seguintes, descrevemos o modelo de contagens e os métodos de enriquecimento, apresentamos a estrutura dos dados, a resposta à DOX, a interação entre os fatores e as vias que distinguem os grupos, e terminamos com as limitações e as conclusões.
+
+\section{Métodos}
+
+\topico{Desenho e dados.}Células H9c2 transduzidas com shRNA controle (\shCT) ou contra \textit{Bclaf1} (\shB) foram mantidas sem tratamento (CT) ou expostas a 1~$\mu$M de DOX por 12~h, com quatro réplicas por grupo. O RNA foi sequenciado por um protocolo 3$'$ \textit{single-end} com identificadores moleculares únicos (UMI) de 14 nucleotídeos, totalizando $3{,}15\times10^{8}$ leituras. Sendo $\beta_{c,t}$ o logaritmo da expressão esperada de um gene no constructo $c\in\{S,B\}$ (\shCT, \shB) e no tratamento $t\in\{C,D\}$, definimos cinco contrastes: $C_1=\beta_{S,D}-\beta_{S,C}$ e $C_4=\beta_{B,D}-\beta_{B,C}$, que medem o efeito da DOX em cada constructo; $C_2=\beta_{B,C}-\beta_{S,C}$ e $C_3=\beta_{B,D}-\beta_{S,D}$, que medem a diferença entre constructos sem e com DOX; e a interação
+\begin{equation}
+C_5 = C_4 - C_1 = C_3 - C_2 ,
+\label{eq:interacao}
+\end{equation}
+que é nula quando a DOX age da mesma forma nos dois contextos. O contraste $C_3$ é a comparação de interesse principal do projeto, e $C_5$ indica se a diferença observada sob DOX decorre de uma resposta distinta ao tratamento.
+
+\topico{Processamento e validação.}Para verificar a reprodutibilidade do processamento, uma amostra piloto foi reprocessada na plataforma Galaxy~\cite{galaxy2024}. As leituras foram filtradas por qualidade com fastp~\cite{chen2018}, alinhadas ao genoma de rato GRCr8 (Ensembl~114) com STAR~\cite{dobin2013} e deduplicadas pelos UMIs com UMI-tools~\cite{smith2017}, que agrupa UMIs que diferem por uma base. A orientação da biblioteca, com 91\% das leituras na fita do transcrito, foi inferida com RSeQC~\cite{wang2012}, e as contagens por gene foram obtidas com featureCounts~\cite{liao2014}, que divide as leituras multimapeadas igualmente entre seus alvos. Como a matriz resultante reproduziu a do fornecedor, esta última foi usada nas 16 amostras.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_estrutura_dados.pdf}
+\caption{Estrutura dos dados. (a) Análise de componentes principais (PCA) da expressão normalizada ($\log$ CPM): PC1 separa os tratamentos e PC2 separa os constructos. (b) PC2 em função da fração de leituras mapeadas; triângulos indicam amostras com \textit{Mycoplasma hyorhinis} detectado. (c) Expressão de \textit{Bclaf1} em contagens por milhão (CPM); pontos são réplicas e barras são médias.}
+\label{fig:estrutura}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_resposta_DOX_interacao.pdf}
+\caption{Resposta à DOX nos dois contextos. (a) \lfc{} da DOX em \shCT{} ($C_1$) contra \shB{} ($C_4$). Em azul, genes significativos nos dois contrastes e na mesma direção; em vermelho, em direções opostas; a linha tracejada indica respostas iguais. (b) Para as 17 vias Hallmark com interação significativa, NES da resposta à DOX em \shCT{} (azul) e em \shB{} (vermelho); símbolos vazios não são significativos. À esquerda, o NES do teste de interação $C_5$; à direita, o padrão, atribuído apenas quando $C_1$ e $C_4$ são ambos significativos.}
+\label{fig:dox}
+\end{figure*}
+
+\topico{Modelo de expressão diferencial.}Após a remoção dos controles sintéticos ERCC e dos genes pouco expressos (\texttt{filterByExpr}~\cite{chen2016}), restaram 12\,232 genes. A contagem $y_{gi}$ do gene $g$ na amostra $i$ foi modelada no edgeR~4.8~\cite{chen2025} por uma distribuição binomial negativa com média $\mu_{gi}$ e variância
+\begin{equation}
+\mathrm{Var}[y_{gi}] = \Phi_g\left[\mu_{gi}+\phi(\bar\mu_g)\,\mu_{gi}^2\right], \qquad \log\mu_{gi}=\mathbf{x}_i^{\top}\boldsymbol\beta_g+\log N_i,
+\label{eq:nb}
+\end{equation}
+em que $\mathbf{x}_i$ indica o grupo da amostra, $\boldsymbol\beta_g$ reúne os coeficientes $\beta_{c,t}$ do gene e $N_i$ é o tamanho efetivo da biblioteca. Na Eq.~(\ref{eq:nb}), o termo linear em $\mu_{gi}$ representa o ruído de contagem (poissoniano), enquanto o termo quadrático representa a variabilidade biológica entre réplicas, com uma dispersão $\phi$ estimada como função da expressão média $\bar\mu_g$ do gene. Os tamanhos $N_i$ incluem fatores de normalização TMM, que corrigem diferenças de composição entre bibliotecas~\cite{robinson2010tmm}. Já a dispersão de quase-verossimilhança $\Phi_g$, própria de cada gene, é encolhida em direção a uma tendência comum por Bayes empírico~\cite{lund2012}, o que estabiliza a estimativa de variância com poucas réplicas. Cada contraste foi avaliado por um teste $F$ e expresso como \lfc, e os valores $p$ foram corrigidos pela taxa de descobertas falsas (FDR) de Benjamini e Hochberg~\cite{benjamini1995}, com limiar FDR $<0{,}05$.
+
+\topico{Análise de vias.}Um conjunto gênico, ou via, é uma lista de genes associados a um processo biológico. Usamos três coleções do MSigDB 2025.1, convertidas para ortólogos de rato: Hallmark, com 49 conjuntos amplos e pouco redundantes~\cite{liberzon2015}; Reactome, com 898 vias organizadas em hierarquia~\cite{milacic2024}; e KEGG MEDICUS, com 112 cascatas de sinalização~\cite{kanehisa2025}. Em todas, mantivemos as vias com 15 a 500 genes. No GSEA~\cite{subramanian2005}, os genes são ordenados pela estatística $r_g=\mathrm{sinal}(\log_2\mathrm{FC}_g)\sqrt{F_g}$, que combina a direção e a evidência estatística de cada gene, e um passeio ao longo dessa lista acumula
+\begin{equation}
+S(k)=\sum_{j\le k,\,g_j\in G}\frac{|r_{g_j}|}{\sum_{g\in G}|r_g|}-\sum_{j\le k,\,g_j\notin G}\frac{1}{n-|G|},
+\label{eq:gsea}
+\end{equation}
+em que $G$ é a via e $n$ é o número de genes. O maior desvio de $S(k)$ em relação a zero é o escore de enriquecimento, que é normalizado (NES) pela média obtida com conjuntos aleatórios do mesmo tamanho~\cite{korotkevich2021}. Assim, um NES positivo indica que os genes da via se concentram entre os aumentados no primeiro grupo do contraste, e os genes que aparecem antes do pico (\textit{leading edge}) são os que carregam o sinal. Como segundo método, o ssGSEA~\cite{barbie2009,hanzelmann2013} calcula um escore por via em cada amostra, e esses escores são testados com limma~\cite{ritchie2015} usando o mesmo desenho. Consideramos robusta uma via significativa nos dois métodos e na mesma direção. Por fim, vias robustas com genes de \textit{leading edge} semelhantes, segundo o índice de Jaccard $J=|A\cap B|/|A\cup B|\ge0{,}25$, foram reunidas por agrupamento hierárquico (ligação completa) em grupos não redundantes.
+
+\section{Resultados e discussão}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig3_vias_C3.pdf}
+\caption{Vias que distinguem \shB{} de \shCT{} sob DOX ($C_3$). (a) NES do GSEA contra a diferença de escore do ssGSEA para as 1059 vias testadas; em cor, as 125 vias robustas (significativas e concordantes nos dois métodos). (b) Um representante por grupo não redundante, organizado por módulo biológico (34 dos 68 grupos; os demais não têm módulo nomeado). A forma indica a coleção (círculo: Hallmark; quadrado: Reactome; triângulo: KEGG MEDICUS) e o tamanho indica o FDR mais conservador entre os dois métodos. Os nomes das vias seguem a nomenclatura original das coleções.}
+\label{fig:vias}
+\end{figure*}
+
+\topico{Validação técnica.}O reprocessamento independente da amostra piloto reproduziu o resultado do fornecedor: a taxa de mapeamento foi de 77,2\% (contra 77,7\%), a soma das contagens diferiu em $0{,}53\%$ e a correlação gene a gene foi $r=0{,}9994$. Na análise completa, os \lfc{} dos quatro contrastes também calculados pelo fornecedor concordaram com $r\ge0{,}9999$, sem nenhum gene significativo em direções opostas nas duas análises. Essa concordância atesta a reprodutibilidade computacional do processamento.
+
+\topico{Estrutura dos dados.}A PCA [Fig.~\ref{fig:estrutura}(a)] mostra que 90,7\% da variância se organiza segundo o desenho experimental: PC1 (64,7\%) separa CT de DOX, e PC2 (26,0\%) separa os constructos. Além disso, as réplicas de cada grupo têm correlação entre 0,985 e 0,994. O silenciamento também é visível nos próprios dados [Fig.~\ref{fig:estrutura}(c)]: a expressão de \textit{Bclaf1} cai 70\% sem DOX ($\log_2\mathrm{FC}=-1{,}73$) e 95\% com DOX ($-4{,}24$), porque a DOX aumenta \textit{Bclaf1} nas células controle e o reduz nas silenciadas. A intensidade da perturbação, portanto, depende do tratamento.
+
+A auditoria dos dados revelou, no entanto, uma coincidência entre o constructo e uma contaminação [Fig.~\ref{fig:estrutura}(b)]. As amostras \shCT{} têm de 69 a 81\% de leituras mapeadas, contra 96 a 98\% nas \shB, e o PC2 acompanha essa taxa ($r=0{,}95$). De fato, o relatório do fornecedor detectou \textit{Mycoplasma hyorhinis} exatamente nas oito amostras \shCT. Como todas as amostras foram sequenciadas na mesma corrida e na mesma lane, um efeito de lote do sequenciamento está descartado, mas não de etapas anteriores, como o cultivo e o preparo das bibliotecas. Constructo e contaminação coincidem, assim, em todas as amostras e não podem ser separados estatisticamente; a seção de Limitações discute por que essa coincidência não compromete as conclusões principais.
+
+\begin{table}[b]
+\caption{Genes com FDR $<0{,}05$ em cada contraste (de 12\,232 testados), separados em aumentados ($\uparrow$) e diminuídos ($\downarrow$) no primeiro grupo da comparação, e subconjunto com variação de pelo menos duas vezes ($|\log_2\mathrm{FC}|\ge1$).}
+\label{tab:degs}
+\centering
+\begin{tabular}{llrrr}
+\toprule
+ & Comparação & $\uparrow$ & $\downarrow$ & $\ge2\times$ \\
+\midrule
+$C_1$ & DOX em \shCT & 4\,856 & 5\,531 & 6\,797 \\
+$C_2$ & \shB{} vs \shCT{} (CT) & 3\,364 & 3\,601 & 1\,746 \\
+$C_3$ & \shB{} vs \shCT{} (DOX) & 3\,418 & 3\,539 & 2\,661 \\
+$C_4$ & DOX em \shB & 4\,742 & 5\,475 & 5\,983 \\
+$C_5$ & interação & 1\,667 & 1\,826 & 853 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\topico{Resposta transcricional à DOX.}A DOX altera a expressão de 85\% dos genes testados em \shCT{} e de 84\% em \shB{} (Tabela~\ref{tab:degs}), uma reprogramação ampla e coerente com um fármaco que age sobre o DNA. Além de amplas, as duas respostas são muito parecidas [Fig.~\ref{fig:dox}(a)]: dos 9\,254 genes significativos em $C_1$ e em $C_4$, 97,7\% mudam na mesma direção, e a correlação entre os \lfc{} é $r=0{,}916$. Ainda assim, 3\,493 genes (29\%) têm interação significativa, isto é, respondem à DOX com intensidade diferente nos dois contextos.
+
+\topico{Efeito de interação ($C_5$) sobre as vias Hallmark.}O NES de $C_5$ vem de um GSEA próprio sobre a lista de genes ordenada pela interação e, portanto, não equivale à diferença entre os NES de $C_1$ e $C_4$. Para interpretá-lo, comparamos as duas respostas nas 17 vias Hallmark com interação significativa [Fig.~\ref{fig:dox}(b)]. Em 12 delas, a DOX age na mesma direção nos dois contextos, e o que muda é a magnitude da resposta. O padrão mais frequente, presente em 7 vias estruturais e mesenquimais, é uma ativação mais fraca em \shB. Na transição epitélio-mesenquimal (EMT), por exemplo, o NES passa de $+2{,}48$ em \shCT{} para $+1{,}96$ em \shB, e essa é a interação mais forte da coleção ($\mathrm{NES}_{C_5}=-2{,}90$, FDR da ordem de $10^{-23}$). Os alvos de MYC~V1 e a fosforilação oxidativa, ao contrário, sobem mais em \shB. Em nenhuma via a direção da resposta se inverte, e as quatro vias que aparecem apenas no termo de interação, sem efeito simples significativo, não devem ser lidas como reversões.
+
+\topico{Vias diferencialmente enriquecidas sob DOX ($C_3$).}No contraste principal, GSEA e ssGSEA concordam bem, com correlação entre 0,81 e 0,84 entre o NES e a diferença de escore, e convergem em 125 vias robustas, das quais 94 são menores e 31 maiores em \shB{} [Fig.~\ref{fig:vias}(a)], sem nenhuma discordância de direção. O agrupamento por genes compartilhados reduz essas vias a 68 grupos, e a organização em módulos não depende do limiar escolhido (60 a 80 grupos para limiares de Jaccard entre 0,15 e 0,35). Os módulos se dividem em dois conjuntos que variam em sentidos opostos [Fig.~\ref{fig:vias}(b)]. Do lado reduzido estão a organização da matriz extracelular, que é a via Reactome mais significativa (NES $=-2{,}53$), a formação de colágeno, as interações de integrinas, a EMT e o aparato contrátil; em particular, seis das sete vias KEGG MEDICUS significativas formam o eixo integrina--FAK--RHO/RAC/CDC42, que liga a matriz ao citoesqueleto de actina. Do lado aumentado estão a tradução, o processamento de RNA ribossômico, os alvos de MYC e E2F e a cadeia respiratória mitocondrial, incluindo a biogênese do complexo~I. Como 100 das 125 vias robustas também têm interação significativa, a diferença observada sob DOX vem, em grande parte, de uma resposta diferente ao tratamento, e não apenas de um estado basal distinto.
+
+A redução coordenada do eixo integrina--FAK interessa diretamente ao projeto, que tem a sinalização de FAK como um de seus focos, pois sugere que, sob DOX, o contexto \shB{} reduz a expressão dos componentes que alimentam essa via. A quantidade de RNA mensageiro indica quais genes a célula está transcrevendo e, portanto, quais vias ela ativa ou reprime. Ela não mede, contudo, a atividade da FAK, que depende da quantidade de proteína, de sua fosforilação, principalmente na tirosina~397, e de sua localização na célula, aspectos que só podem ser avaliados por ensaios de proteína.
+
+\section{Limitações}
+Os experimentos usaram a linhagem H9c2, derivada de coração embrionário de rato~\cite{kimes1976}. Por serem cardiomioblastos que ainda se dividem, essas células não reproduzem todas as características de um cardiomiócito adulto, como a organização completa do sarcômero e a baixa taxa de proliferação, e vias ligadas ao ciclo celular, por exemplo, tendem a ter mais peso nelas do que no coração adulto. No entanto, a linhagem mantém a origem cardíaca e permite controlar o silenciamento e o tratamento em condições padronizadas, com réplicas muito reprodutíveis, o que a torna adequada para identificar as vias biológicas associadas à resposta à DOX.
+
+A contaminação por micoplasma é comum em culturas celulares e pode alterar a expressão gênica do hospedeiro~\cite{olarerin2015}. Neste experimento, \textit{Mycoplasma hyorhinis} foi detectado apenas nas amostras \shCT, de modo que constructo e contaminação não podem ser separados estatisticamente. Alguns resultados, porém, indicam que ela não determina as conclusões principais. Dentro de cada constructo, a condição de contaminação é a mesma com e sem DOX, de modo que os efeitos do tratamento ($C_1$ e $C_4$) não dependem dela; esses efeitos, além disso, são muito semelhantes entre os dois contextos (97,7\% dos genes na mesma direção), o que mostra que a contaminação não alterou de forma substancial a resposta à DOX. O silenciamento de \textit{Bclaf1} também é detectado com clareza, e as vias que distinguem os grupos sob DOX são coerentes entre coleções e métodos. Ainda assim, repetir o experimento em culturas livres de micoplasma permitirá confirmar que a magnitude das diferenças entre os contextos ($C_3$ e $C_5$) se deve à BCLAF1.
+
+Há, ainda, três limitações técnicas. O protocolo 3$'$ quantifica a expressão de cada gene, mas não permite estudar \textit{splicing}, uma das funções atribuídas à BCLAF1~\cite{vohhodina2017}. Além disso, o gene-alvo aparece no arquivo de anotação com o identificador ENSRNOG00000058050, rotulado como \textit{Mtfr2}, o que precisa ser conferido com a sequência do shRNA. Por fim, a concordância entre GSEA e ssGSEA, entre as coleções de vias e com a análise do fornecedor mostra que o resultado não depende do método estatístico escolhido; como todas essas análises usam as mesmas 16 amostras, porém, essa concordância não substitui a replicação biológica com novas culturas e um segundo shRNA independente.
+
+\section{Conclusões}
+A cardiotoxicidade da DOX envolve dano ao DNA, estresse oxidativo e disfunção mitocondrial em células cardíacas~\cite{zhang2012,cappetta2017}, e este trabalho investigou se a BCLAF1 modula essa resposta. A análise transcriptômica de 16 amostras de H9c2, com o processamento validado de forma independente, mostrou que a DOX altera a expressão da maior parte dos genes testados e que essa resposta é majoritariamente compartilhada entre células controle e células com silenciamento de \textit{Bclaf1}. A BCLAF1, portanto, não determina se a célula responde ao fármaco, mas com que intensidade ela altera a expressão de conjuntos específicos de vias biológicas.
+
+Dois desses conjuntos de vias têm relação conhecida com a cardiotoxicidade da DOX: a disfunção mitocondrial é um dos mecanismos centrais da lesão~\cite{zhang2012}, e a sinalização por integrinas e FAK protege cardiomiócitos contra o fármaco~\cite{cheng2014}. Com menos BCLAF1, a DOX ativa com menor intensidade os genes de remodelamento estrutural e com maior intensidade os de respiração mitocondrial; assim, sob DOX, as células \shB{} expressam menos as vias de matriz extracelular, adesão e contração, que incluem o eixo integrina--FAK--RHO, e mais as vias de tradução e de respiração mitocondrial. Esse padrão, recuperado por três coleções de vias e dois métodos de enriquecimento, indica que a BCLAF1 participa da ligação entre o dano causado pela DOX e a resposta estrutural e metabólica da célula. As consequências para o coração podem, no entanto, ir em sentidos opostos: um remodelamento menos intenso poderia limitar alterações estruturais induzidas pela DOX, enquanto a menor expressão do eixo integrina--FAK poderia enfraquecer essa via de sobrevivência. Esses eixos são, portanto, os alvos prioritários para os ensaios funcionais do projeto.
+
+\begin{acknowledgments}
+Agradecemos aos membros do Laboratório de Física Biológica e Sinalização Celular (IB/UNICAMP) pela condução dos experimentos celulares e pelas discussões ao longo da análise.
+\end{acknowledgments}
+
+\begin{thebibliography}{99}
+\bibitem{octavia2012} Y. Octavia \textit{et al.}, J. Mol. Cell. Cardiol. \textbf{52}, 1213 (2012).
+\bibitem{cappetta2017} D. Cappetta \textit{et al.}, Oxid. Med. Cell. Longev. \textbf{2017}, 1521020 (2017).
+\bibitem{zhang2012} S. Zhang \textit{et al.}, Nat. Med. \textbf{18}, 1639 (2012).
+\bibitem{mitra2005} S. K. Mitra, D. A. Hanson e D. D. Schlaepfer, Nat. Rev. Mol. Cell Biol. \textbf{6}, 56 (2005).
+\bibitem{pereira2014} M. B. M. Pereira \textit{et al.}, Nat. Commun. \textbf{5}, 5159 (2014).
+\bibitem{cheng2014} Z. Cheng \textit{et al.}, J. Mol. Cell. Cardiol. \textbf{67}, 1 (2014).
+\bibitem{kasof1999} G. M. Kasof, L. Goyal e E. White, Mol. Cell. Biol. \textbf{19}, 4390 (1999).
+\bibitem{lee2012} Y. Y. Lee \textit{et al.}, Cell Death Dis. \textbf{3}, e359 (2012).
+\bibitem{vohhodina2017} J. Vohhodina \textit{et al.}, Nucleic Acids Res. \textbf{45}, 12816 (2017).
+\bibitem{kimes1976} B. W. Kimes e B. L. Brandt, Exp. Cell Res. \textbf{98}, 367 (1976).
+\bibitem{galaxy2024} The Galaxy Community, Nucleic Acids Res. \textbf{52}, W83 (2024).
+\bibitem{chen2018} S. Chen, Y. Zhou, Y. Chen e J. Gu, Bioinformatics \textbf{34}, i884 (2018).
+\bibitem{dobin2013} A. Dobin \textit{et al.}, Bioinformatics \textbf{29}, 15 (2013).
+\bibitem{smith2017} T. Smith, A. Heger e I. Sudbery, Genome Res. \textbf{27}, 491 (2017).
+\bibitem{wang2012} L. Wang, S. Wang e W. Li, Bioinformatics \textbf{28}, 2184 (2012).
+\bibitem{liao2014} Y. Liao, G. K. Smyth e W. Shi, Bioinformatics \textbf{30}, 923 (2014).
+\bibitem{chen2016} Y. Chen, A. T. L. Lun e G. K. Smyth, F1000Research \textbf{5}, 1438 (2016).
+\bibitem{chen2025} Y. Chen, L. Chen, A. T. L. Lun, P. L. Baldoni e G. K. Smyth, Nucleic Acids Res. \textbf{53}, gkaf018 (2025).
+\bibitem{robinson2010tmm} M. D. Robinson e A. Oshlack, Genome Biol. \textbf{11}, R25 (2010).
+\bibitem{lund2012} S. P. Lund, D. Nettleton, D. J. McCarthy e G. K. Smyth, Stat. Appl. Genet. Mol. Biol. \textbf{11}, 8 (2012).
+\bibitem{benjamini1995} Y. Benjamini e Y. Hochberg, J. R. Stat. Soc. B \textbf{57}, 289 (1995).
+\bibitem{liberzon2015} A. Liberzon \textit{et al.}, Cell Syst. \textbf{1}, 417 (2015).
+\bibitem{milacic2024} M. Milacic \textit{et al.}, Nucleic Acids Res. \textbf{52}, D672 (2024).
+\bibitem{kanehisa2025} M. Kanehisa \textit{et al.}, Nucleic Acids Res. \textbf{53}, D672 (2025).
+\bibitem{subramanian2005} A. Subramanian \textit{et al.}, Proc. Natl. Acad. Sci. USA \textbf{102}, 15545 (2005).
+\bibitem{korotkevich2021} G. Korotkevich \textit{et al.}, bioRxiv 060012 (2021), \href{https://doi.org/10.1101/060012}{doi:10.1101/060012}.
+\bibitem{barbie2009} D. A. Barbie \textit{et al.}, Nature \textbf{462}, 108 (2009).
+\bibitem{hanzelmann2013} S. Hänzelmann, R. Castelo e J. Guinney, BMC Bioinformatics \textbf{14}, 7 (2013).
+\bibitem{ritchie2015} M. E. Ritchie \textit{et al.}, Nucleic Acids Res. \textbf{43}, e47 (2015).
+\bibitem{olarerin2015} A. O. Olarerin-George e J. B. Hogenesch, Nucleic Acids Res. \textbf{43}, 2535 (2015).
+\end{thebibliography}
+
+\clearpage
+\onecolumngrid
+\section*{Página adicional obrigatória: link do vídeo}
+Esta página deve ser anexada ao final do trabalho final em PDF e não conta no limite recomendado de quatro páginas do artigo. O mesmo link também deverá ser informado pelo formulário Google indicado no Moodle.
+
+\begin{tabular}{p{0.39\textwidth}p{0.55\textwidth}}
+\textbf{Nome do(a) estudante:} & Arthur de Melo Pelozo \\[0.6em]
+\textbf{RA:} & 241855 \\[0.6em]
+\textbf{Disciplina:} & F590 \\[0.6em]
+\textbf{Título do trabalho:} & Assinatura transcriptômica da resposta à doxorrubicina em cardiomioblastos H9c2 com silenciamento de \textit{Bclaf1} \\[0.6em]
+\textbf{Link completo do vídeo:} & \url{https://youtu.be/j9LCabu6qgM} \\[0.6em]
+\textbf{Link testado em navegador anônimo ou sem login?} & Sim \\[0.6em]
+\textbf{Data de envio do vídeo e do trabalho ao(à) orientador(a):} & 26/11/2026 \\[0.6em]
+\end{tabular}
+
+\vspace{1em}
+\noindent\textbf{Observação:} o estudante deve garantir que o vídeo possa ser acessado por quem receber o link. Recomenda-se testar o acesso em janela anônima ou em navegador sem login.
+
+\end{document}

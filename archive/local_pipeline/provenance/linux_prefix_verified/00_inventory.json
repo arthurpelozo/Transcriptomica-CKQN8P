@@ -1,0 +1,33 @@
+{
+  "stage": "00_inventory",
+  "run_id": "linux_prefix_verified",
+  "command": [
+    "/mnt/c/Users/arthu/Downloads/Biof\u00edsica_lab_Transcript\u00f4mica/scripts/00_inventory.py",
+    "--quick",
+    "--run-id",
+    "linux_prefix_verified"
+  ],
+  "python": "3.12.3 (main, Nov  6 2025, 13:44:16) [GCC 13.3.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "git_commit": "NOT_A_GIT_REPOSITORY_OR_NO_COMMIT",
+  "started_utc": "2026-09-04T23:27:49.836382+00:00",
+  "inputs": {
+    "config/analysis.yaml": "bd5b362427e413946efdcc13bd8928a159c2dbfadeb0b3fe13d97d63511b554c",
+    "config/contrasts.tsv": "9829acd56812b007d06767f8d20e713d80c436aeb4347701fb25f145cc3c985c",
+    "config/reference_candidate_GRCr8.tsv": "9abc5d65f6c38d81c6607627c056ec4238afb25c7d2fc1a01adcc4599c2fdade",
+    "config/samples.tsv": "20851b407c2bc0d0f112075c0980dd56d204e504d94c1e259ac7a4e374bd2df2",
+    "metadata/count_provenance.template.tsv": "e5c4e244f8ce84e1ee05914048f197426038896cd41dd339ae032488a98bfd1a",
+    "metadata/experiment_metadata.yaml": "b44b301431fe6c4dc75beab78fcd5ea753f647316998f38ebae174454b537da2",
+    "metadata/review_status.tsv": "f377e62a99dc9b11ebf421708888fb1fe42858259d45fa0865c3705f401facd4",
+    "scripts/00_inventory.py": "f53eb221331861a0852e365587e229fe1047fd5fda86a4dcb77a52fb0fa85ff0",
+    "scripts/01_reference_audit.py": "3dd501086f098658855ce1b753fffa6efa0c2d825cc067d596a6808d3bc2c3a5",
+    "scripts/project_utils.py": "714b6754c23c4fc4bba533321456bdce80516f6755e915faf80b1e449780380a",
+    "scripts/08_vendor_benchmark.R": "561051c4e2cf9d94dada29ac48918dc1a5875af6bd260151d4e3f1ea900b89e9",
+    "scripts/09_sample_qc_edger.R": "ad74aaee4766dfc297d8f8023c19550f9d508e6b34f24d9078d9252b3a69a6d3",
+    "scripts/10_differential_expression.R": "7c2b237b3a8f5ab3e47c2553c871f6684aec40a9ac6e20377410e5cf17a1e205",
+    "scripts/setup_R.R": "64f00867388842b3274e67b912019f1663608c0f403a0421c5fee4d209aed7c2",
+    "scripts/R/common.R": "f08f03408f68f946bf7d26e1e50f27313bff31a5d8b247ce8e7cdac48fc574af",
+    "scripts/00_inventory.sh": "d8f91a0cce62748bd97e397624001c4cda66d2b39eeb515eff3730337cfec2a1",
+    "scripts/01_reference_audit.sh": "465c1522b288265f8aa079c20602b307d6953eb31c3102d6ed84ec5188f00f40"
+  }
+}

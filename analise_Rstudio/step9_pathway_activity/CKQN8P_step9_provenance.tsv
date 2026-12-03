@@ -1,0 +1,23 @@
+parameter	value
+analysis	sample-level pathway enrichment/activity
+primary_method	ssGSEA
+expression_input	TMM-normalized logCPM, prior.count=2
+input_genes	12232
+samples	16
+Hallmark_sets	49
+Reactome_sets	898
+KEGG_MEDICUS_sets	112
+total_gene_sets	1059
+ssGSEA_alpha	0.25
+ssGSEA_normalize	TRUE
+ssGSEA_minSize	15
+ssGSEA_maxSize	500
+parallelization	BiocParallel SerialParam
+pathway_statistics	limma on ssGSEA scores
+pathway_FDR_primary	BH FDR within collection
+C3_definition	shBclaf1_DOX - shCT_DOX
+C5_definition	(shBclaf1_DOX-shBclaf1_CT) - (shCT_DOX-shCT_CT)
+MSigDB_Reactome_version	2025.1.Hs
+MSigDB_KEGG_version	2025.1.Hs
+GSVA_version	2.4.1
+limma_version	3.66.0

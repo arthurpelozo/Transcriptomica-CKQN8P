@@ -1,0 +1,3 @@
+@HD	VN:1.6	SO:unsorted	GO:query
+@CO	Reverse with: samtools fastq -0 unpaired.fastq 
+@PG	ID:samtools	PN:samtools	VN:1.21	CL:samtools import -0 CKQN8P_3_Unmapped.out.mate1 -o CKQN8P_3_unmapped.out.bam

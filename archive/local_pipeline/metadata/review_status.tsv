@@ -1,0 +1,5 @@
+item	status	reviewer	notes
+sample_mapping	PENDING		Conferir config/samples.tsv com o registro experimental
+biological_independence	PENDING		Confirmar se ha pareamento; modelo atual assume 16 amostras independentes
+reference_and_umi	PENDING		Confirmar FASTA GTF ERCC e parametros UMI
+technical_benchmark	PENDING		Revisar processamento independente e benchmark antes de edgeR

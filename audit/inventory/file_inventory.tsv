@@ -1,0 +1,105 @@
+path	filename	extension	size_bytes	sample_id	file_role
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_10_10__shBclaf1_CT_rep_2__dedup-mapped-reads.bam	CKQN8P_10_10__shBclaf1_CT_rep_2__dedup-mapped-reads.bam	.bam	432802139	CKQN8P_10	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_10_10__shBclaf1_CT_rep_2__dedup-mapped-reads.bam.csi	CKQN8P_10_10__shBclaf1_CT_rep_2__dedup-mapped-reads.bam.csi	.bam.csi	523173		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_10_10__shBclaf1_CT_rep_2__unmapped-reads.bam	CKQN8P_10_10__shBclaf1_CT_rep_2__unmapped-reads.bam	.bam	25566210	CKQN8P_10	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_11_11__shBclaf1_CT_rep_3__dedup-mapped-reads.bam	CKQN8P_11_11__shBclaf1_CT_rep_3__dedup-mapped-reads.bam	.bam	323636930	CKQN8P_11	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_11_11__shBclaf1_CT_rep_3__dedup-mapped-reads.bam.csi	CKQN8P_11_11__shBclaf1_CT_rep_3__dedup-mapped-reads.bam.csi	.bam.csi	442445		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_11_11__shBclaf1_CT_rep_3__unmapped-reads.bam	CKQN8P_11_11__shBclaf1_CT_rep_3__unmapped-reads.bam	.bam	29139585	CKQN8P_11	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_12_12__shBclaf1_CT_rep_4__dedup-mapped-reads.bam	CKQN8P_12_12__shBclaf1_CT_rep_4__dedup-mapped-reads.bam	.bam	352513867	CKQN8P_12	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_12_12__shBclaf1_CT_rep_4__dedup-mapped-reads.bam.csi	CKQN8P_12_12__shBclaf1_CT_rep_4__dedup-mapped-reads.bam.csi	.bam.csi	474408		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_12_12__shBclaf1_CT_rep_4__unmapped-reads.bam	CKQN8P_12_12__shBclaf1_CT_rep_4__unmapped-reads.bam	.bam	23576526	CKQN8P_12	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_13_13__shBclaf1_DOX_rep_1__dedup-mapped-reads.bam	CKQN8P_13_13__shBclaf1_DOX_rep_1__dedup-mapped-reads.bam	.bam	357888965	CKQN8P_13	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_13_13__shBclaf1_DOX_rep_1__dedup-mapped-reads.bam.csi	CKQN8P_13_13__shBclaf1_DOX_rep_1__dedup-mapped-reads.bam.csi	.bam.csi	580486		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_13_13__shBclaf1_DOX_rep_1__unmapped-reads.bam	CKQN8P_13_13__shBclaf1_DOX_rep_1__unmapped-reads.bam	.bam	26033110	CKQN8P_13	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_14_14__shBclaf1_DOX_rep_2__dedup-mapped-reads.bam	CKQN8P_14_14__shBclaf1_DOX_rep_2__dedup-mapped-reads.bam	.bam	272336468	CKQN8P_14	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_14_14__shBclaf1_DOX_rep_2__dedup-mapped-reads.bam.csi	CKQN8P_14_14__shBclaf1_DOX_rep_2__dedup-mapped-reads.bam.csi	.bam.csi	536957		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_14_14__shBclaf1_DOX_rep_2__unmapped-reads.bam	CKQN8P_14_14__shBclaf1_DOX_rep_2__unmapped-reads.bam	.bam	26116100	CKQN8P_14	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_15_15__shBclaf1_DOX_rep_3__dedup-mapped-reads.bam	CKQN8P_15_15__shBclaf1_DOX_rep_3__dedup-mapped-reads.bam	.bam	334386763	CKQN8P_15	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_15_15__shBclaf1_DOX_rep_3__dedup-mapped-reads.bam.csi	CKQN8P_15_15__shBclaf1_DOX_rep_3__dedup-mapped-reads.bam.csi	.bam.csi	577833		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_15_15__shBclaf1_DOX_rep_3__unmapped-reads.bam	CKQN8P_15_15__shBclaf1_DOX_rep_3__unmapped-reads.bam	.bam	29739962	CKQN8P_15	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_16_16__shBclaf1_DOX_rep_4__dedup-mapped-reads.bam	CKQN8P_16_16__shBclaf1_DOX_rep_4__dedup-mapped-reads.bam	.bam	357486312	CKQN8P_16	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_16_16__shBclaf1_DOX_rep_4__dedup-mapped-reads.bam.csi	CKQN8P_16_16__shBclaf1_DOX_rep_4__dedup-mapped-reads.bam.csi	.bam.csi	579359		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_16_16__shBclaf1_DOX_rep_4__unmapped-reads.bam	CKQN8P_16_16__shBclaf1_DOX_rep_4__unmapped-reads.bam	.bam	30296298	CKQN8P_16	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_1_1__shCT_CT_rep_1__dedup-mapped-reads.bam	CKQN8P_1_1__shCT_CT_rep_1__dedup-mapped-reads.bam	.bam	362210713	CKQN8P_1	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_1_1__shCT_CT_rep_1__dedup-mapped-reads.bam.csi	CKQN8P_1_1__shCT_CT_rep_1__dedup-mapped-reads.bam.csi	.bam.csi	668044		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_1_1__shCT_CT_rep_1__unmapped-reads.bam	CKQN8P_1_1__shCT_CT_rep_1__unmapped-reads.bam	.bam	150494534	CKQN8P_1	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_2_2__shCT_CT_rep_2__dedup-mapped-reads.bam	CKQN8P_2_2__shCT_CT_rep_2__dedup-mapped-reads.bam	.bam	358891094	CKQN8P_2	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_2_2__shCT_CT_rep_2__dedup-mapped-reads.bam.csi	CKQN8P_2_2__shCT_CT_rep_2__dedup-mapped-reads.bam.csi	.bam.csi	657646		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_2_2__shCT_CT_rep_2__unmapped-reads.bam	CKQN8P_2_2__shCT_CT_rep_2__unmapped-reads.bam	.bam	138968122	CKQN8P_2	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_3_3__shCT_CT_rep_3__dedup-mapped-reads.bam	CKQN8P_3_3__shCT_CT_rep_3__dedup-mapped-reads.bam	.bam	278925020	CKQN8P_3	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_3_3__shCT_CT_rep_3__dedup-mapped-reads.bam.csi	CKQN8P_3_3__shCT_CT_rep_3__dedup-mapped-reads.bam.csi	.bam.csi	479192		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_3_3__shCT_CT_rep_3__unmapped-reads.bam	CKQN8P_3_3__shCT_CT_rep_3__unmapped-reads.bam	.bam	203752625	CKQN8P_3	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_4_4__shCT_CT_rep_4__dedup-mapped-reads.bam	CKQN8P_4_4__shCT_CT_rep_4__dedup-mapped-reads.bam	.bam	296086541	CKQN8P_4	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_4_4__shCT_CT_rep_4__dedup-mapped-reads.bam.csi	CKQN8P_4_4__shCT_CT_rep_4__dedup-mapped-reads.bam.csi	.bam.csi	415104		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_4_4__shCT_CT_rep_4__unmapped-reads.bam	CKQN8P_4_4__shCT_CT_rep_4__unmapped-reads.bam	.bam	158607197	CKQN8P_4	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_5_5__shCT_DOX_rep_1__dedup-mapped-reads.bam	CKQN8P_5_5__shCT_DOX_rep_1__dedup-mapped-reads.bam	.bam	323937049	CKQN8P_5	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_5_5__shCT_DOX_rep_1__dedup-mapped-reads.bam.csi	CKQN8P_5_5__shCT_DOX_rep_1__dedup-mapped-reads.bam.csi	.bam.csi	548271		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_5_5__shCT_DOX_rep_1__unmapped-reads.bam	CKQN8P_5_5__shCT_DOX_rep_1__unmapped-reads.bam	.bam	149868068	CKQN8P_5	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_6_6__shCT_DOX_rep_2__dedup-mapped-reads.bam	CKQN8P_6_6__shCT_DOX_rep_2__dedup-mapped-reads.bam	.bam	333206462	CKQN8P_6	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_6_6__shCT_DOX_rep_2__dedup-mapped-reads.bam.csi	CKQN8P_6_6__shCT_DOX_rep_2__dedup-mapped-reads.bam.csi	.bam.csi	555804		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_6_6__shCT_DOX_rep_2__unmapped-reads.bam	CKQN8P_6_6__shCT_DOX_rep_2__unmapped-reads.bam	.bam	119128305	CKQN8P_6	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_7_7__shCT_DOX_rep_3__dedup-mapped-reads.bam	CKQN8P_7_7__shCT_DOX_rep_3__dedup-mapped-reads.bam	.bam	291968107	CKQN8P_7	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_7_7__shCT_DOX_rep_3__dedup-mapped-reads.bam.csi	CKQN8P_7_7__shCT_DOX_rep_3__dedup-mapped-reads.bam.csi	.bam.csi	536108		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_7_7__shCT_DOX_rep_3__unmapped-reads.bam	CKQN8P_7_7__shCT_DOX_rep_3__unmapped-reads.bam	.bam	123419908	CKQN8P_7	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_8_8__shCT_DOX_rep_4__dedup-mapped-reads.bam	CKQN8P_8_8__shCT_DOX_rep_4__dedup-mapped-reads.bam	.bam	327747536	CKQN8P_8	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_8_8__shCT_DOX_rep_4__dedup-mapped-reads.bam.csi	CKQN8P_8_8__shCT_DOX_rep_4__dedup-mapped-reads.bam.csi	.bam.csi	549199		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_8_8__shCT_DOX_rep_4__unmapped-reads.bam	CKQN8P_8_8__shCT_DOX_rep_4__unmapped-reads.bam	.bam	104426780	CKQN8P_8	vendor_unmapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_9_9__shBclaf1_CT_rep_1__dedup-mapped-reads.bam	CKQN8P_9_9__shBclaf1_CT_rep_1__dedup-mapped-reads.bam	.bam	402892449	CKQN8P_9	vendor_dedup_mapped_bam
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_9_9__shBclaf1_CT_rep_1__dedup-mapped-reads.bam.csi	CKQN8P_9_9__shBclaf1_CT_rep_1__dedup-mapped-reads.bam.csi	.bam.csi	488664		vendor_auxiliary
+Raw_Data/CKQN8P_bam/CKQN8P_bam/CKQN8P_9_9__shBclaf1_CT_rep_1__unmapped-reads.bam	CKQN8P_9_9__shBclaf1_CT_rep_1__unmapped-reads.bam	.bam	24431451	CKQN8P_9	vendor_unmapped_bam
+Raw_Data/CKQN8P_fastq/CKQN8P_10_10__shBclaf1_CT_rep_2_.fastq.gz	CKQN8P_10_10__shBclaf1_CT_rep_2_.fastq.gz	.fastq.gz	904572244	CKQN8P_10	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_11_11__shBclaf1_CT_rep_3_.fastq.gz	CKQN8P_11_11__shBclaf1_CT_rep_3_.fastq.gz	.fastq.gz	933755485	CKQN8P_11	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_12_12__shBclaf1_CT_rep_4_.fastq.gz	CKQN8P_12_12__shBclaf1_CT_rep_4_.fastq.gz	.fastq.gz	863951133	CKQN8P_12	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_13_13__shBclaf1_DOX_rep_1_.fastq.gz	CKQN8P_13_13__shBclaf1_DOX_rep_1_.fastq.gz	.fastq.gz	852439807	CKQN8P_13	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_14_14__shBclaf1_DOX_rep_2_.fastq.gz	CKQN8P_14_14__shBclaf1_DOX_rep_2_.fastq.gz	.fastq.gz	748104560	CKQN8P_14	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_15_15__shBclaf1_DOX_rep_3_.fastq.gz	CKQN8P_15_15__shBclaf1_DOX_rep_3_.fastq.gz	.fastq.gz	812591450	CKQN8P_15	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_16_16__shBclaf1_DOX_rep_4_.fastq.gz	CKQN8P_16_16__shBclaf1_DOX_rep_4_.fastq.gz	.fastq.gz	868904183	CKQN8P_16	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_1_1__shCT_CT_rep_1_.fastq.gz	CKQN8P_1_1__shCT_CT_rep_1_.fastq.gz	.fastq.gz	884565853	CKQN8P_1	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_2_2__shCT_CT_rep_2_.fastq.gz	CKQN8P_2_2__shCT_CT_rep_2_.fastq.gz	.fastq.gz	855520541	CKQN8P_2	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_3_3__shCT_CT_rep_3_.fastq.gz	CKQN8P_3_3__shCT_CT_rep_3_.fastq.gz	.fastq.gz	833873755	CKQN8P_3	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_4_4__shCT_CT_rep_4_.fastq.gz	CKQN8P_4_4__shCT_CT_rep_4_.fastq.gz	.fastq.gz	838831839	CKQN8P_4	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_5_5__shCT_DOX_rep_1_.fastq.gz	CKQN8P_5_5__shCT_DOX_rep_1_.fastq.gz	.fastq.gz	840699864	CKQN8P_5	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_6_6__shCT_DOX_rep_2_.fastq.gz	CKQN8P_6_6__shCT_DOX_rep_2_.fastq.gz	.fastq.gz	862534297	CKQN8P_6	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_7_7__shCT_DOX_rep_3_.fastq.gz	CKQN8P_7_7__shCT_DOX_rep_3_.fastq.gz	.fastq.gz	836069162	CKQN8P_7	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_8_8__shCT_DOX_rep_4_.fastq.gz	CKQN8P_8_8__shCT_DOX_rep_4_.fastq.gz	.fastq.gz	818847979	CKQN8P_8	raw_fastq
+Raw_Data/CKQN8P_fastq/CKQN8P_9_9__shBclaf1_CT_rep_1_.fastq.gz	CKQN8P_9_9__shBclaf1_CT_rep_1_.fastq.gz	.fastq.gz	921976095	CKQN8P_9	raw_fastq
+Raw_Data/CKQN8P_results/CKQN8P-correlation-heatmap.png	CKQN8P-correlation-heatmap.png	.png	578952		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P-expression-matrix.tsv	CKQN8P-expression-matrix.tsv	.tsv	11588608		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P-gene-biotype-5plus_reads-summary.csv	CKQN8P-gene-biotype-5plus_reads-summary.csv	.csv	998		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P-gene-biotype-5plus_reads.html	CKQN8P-gene-biotype-5plus_reads.html	.html	4860092		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P-mapping-stats-reads.csv	CKQN8P-mapping-stats-reads.csv	.csv	766		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P-methods.txt	CKQN8P-methods.txt	.txt	1634		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P-multiqc-report.html	CKQN8P-multiqc-report.html	.html	2964784		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P-pca-scatter.html	CKQN8P-pca-scatter.html	.html	4855042		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv	CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv	.tsv	327		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv	CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv	.tsv	328		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv	CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv	.tsv	328		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv	CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv	.tsv	330		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv	CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv	.tsv	329		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv	CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv	.tsv	329		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv	CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv	.tsv	328		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv	CKQN8P_1_1__shCT_CT_rep_1_.tsv	.tsv	328		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv	CKQN8P_2_2__shCT_CT_rep_2_.tsv	.tsv	327		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv	CKQN8P_3_3__shCT_CT_rep_3_.tsv	.tsv	330		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv	CKQN8P_4_4__shCT_CT_rep_4_.tsv	.tsv	329		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv	CKQN8P_5_5__shCT_DOX_rep_1_.tsv	.tsv	330		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv	CKQN8P_6_6__shCT_DOX_rep_2_.tsv	.tsv	331		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv	CKQN8P_7_7__shCT_DOX_rep_3_.tsv	.tsv	329		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv	CKQN8P_8_8__shCT_DOX_rep_4_.tsv	.tsv	329		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv	CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv	.tsv	330		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_10_10__shBclaf1_CT_rep_2_.html	CKQN8P_10_10__shBclaf1_CT_rep_2_.html	.html	2402450		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_11_11__shBclaf1_CT_rep_3_.html	CKQN8P_11_11__shBclaf1_CT_rep_3_.html	.html	2402427		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_12_12__shBclaf1_CT_rep_4_.html	CKQN8P_12_12__shBclaf1_CT_rep_4_.html	.html	2425027		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_13_13__shBclaf1_DOX_rep_1_.html	CKQN8P_13_13__shBclaf1_DOX_rep_1_.html	.html	2426416		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_14_14__shBclaf1_DOX_rep_2_.html	CKQN8P_14_14__shBclaf1_DOX_rep_2_.html	.html	2428989		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_15_15__shBclaf1_DOX_rep_3_.html	CKQN8P_15_15__shBclaf1_DOX_rep_3_.html	.html	2429028		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_16_16__shBclaf1_DOX_rep_4_.html	CKQN8P_16_16__shBclaf1_DOX_rep_4_.html	.html	2429093		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_1_1__shCT_CT_rep_1_.html	CKQN8P_1_1__shCT_CT_rep_1_.html	.html	2455403		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_2_2__shCT_CT_rep_2_.html	CKQN8P_2_2__shCT_CT_rep_2_.html	.html	2455314		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_3_3__shCT_CT_rep_3_.html	CKQN8P_3_3__shCT_CT_rep_3_.html	.html	2455262		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_4_4__shCT_CT_rep_4_.html	CKQN8P_4_4__shCT_CT_rep_4_.html	.html	2455372		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_5_5__shCT_DOX_rep_1_.html	CKQN8P_5_5__shCT_DOX_rep_1_.html	.html	2455609		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_6_6__shCT_DOX_rep_2_.html	CKQN8P_6_6__shCT_DOX_rep_2_.html	.html	2455387		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_7_7__shCT_DOX_rep_3_.html	CKQN8P_7_7__shCT_DOX_rep_3_.html	.html	2455439		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_8_8__shCT_DOX_rep_4_.html	CKQN8P_8_8__shCT_DOX_rep_4_.html	.html	2455474		vendor_auxiliary
+Raw_Data/CKQN8P_results/CKQN8P_per-sample-multiqc-report/CKQN8P_9_9__shBclaf1_CT_rep_1_.html	CKQN8P_9_9__shBclaf1_CT_rep_1_.html	.html	2402461		vendor_auxiliary

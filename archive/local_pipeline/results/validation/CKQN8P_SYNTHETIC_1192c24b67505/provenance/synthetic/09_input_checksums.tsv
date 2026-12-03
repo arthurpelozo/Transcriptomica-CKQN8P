@@ -1,0 +1,9 @@
+path	md5
+config/samples.tsv	1abca2f662d8884b5d02a27e25c90ae0
+config/contrasts.tsv	afc6e52971781624b5798b622d97673a
+config/analysis.yaml	95ce0e636c3db03c951fa1bc5015d4de
+metadata/experiment_metadata.yaml	c6d69146328a2b82d36661e823450896
+metadata/review_status.tsv	270dcfb33e771a51bd71d2ff3e05bab8
+results/07_counts/count_matrix.tsv	93d803b725e07ac81d8eacea37be3af4
+results/07_counts/gene_annotation.tsv	b89c24c8d92b4207806e38c1e6f91db4
+results/07_counts/count_provenance.tsv	89cc16cf7a11afc8202311847ba6d4e1

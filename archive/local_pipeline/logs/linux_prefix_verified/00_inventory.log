@@ -1,0 +1,33 @@
+2026-09-04 20:27:53,125 INFO Checking CKQN8P_1 (prefix)
+2026-09-04 20:27:53,126 INFO Checking CKQN8P_2 (prefix)
+2026-09-04 20:27:53,163 INFO Finished CKQN8P_2: 1000 records examined
+2026-09-04 20:27:53,164 INFO Finished CKQN8P_1: 1000 records examined
+2026-09-04 20:27:53,165 INFO Checking CKQN8P_4 (prefix)
+2026-09-04 20:27:53,165 INFO Checking CKQN8P_3 (prefix)
+2026-09-04 20:27:53,198 INFO Finished CKQN8P_4: 1000 records examined
+2026-09-04 20:27:53,201 INFO Checking CKQN8P_5 (prefix)
+2026-09-04 20:27:53,203 INFO Finished CKQN8P_3: 1000 records examined
+2026-09-04 20:27:53,204 INFO Checking CKQN8P_6 (prefix)
+2026-09-04 20:27:53,236 INFO Finished CKQN8P_5: 1000 records examined
+2026-09-04 20:27:53,237 INFO Checking CKQN8P_7 (prefix)
+2026-09-04 20:27:53,237 INFO Finished CKQN8P_6: 1000 records examined
+2026-09-04 20:27:53,239 INFO Checking CKQN8P_8 (prefix)
+2026-09-04 20:27:53,271 INFO Finished CKQN8P_7: 1000 records examined
+2026-09-04 20:27:53,271 INFO Checking CKQN8P_9 (prefix)
+2026-09-04 20:27:53,272 INFO Finished CKQN8P_8: 1000 records examined
+2026-09-04 20:27:53,273 INFO Checking CKQN8P_10 (prefix)
+2026-09-04 20:27:53,294 INFO Finished CKQN8P_10: 1000 records examined
+2026-09-04 20:27:53,294 INFO Checking CKQN8P_11 (prefix)
+2026-09-04 20:27:53,314 INFO Finished CKQN8P_9: 1000 records examined
+2026-09-04 20:27:53,315 INFO Checking CKQN8P_12 (prefix)
+2026-09-04 20:27:53,332 INFO Finished CKQN8P_11: 1000 records examined
+2026-09-04 20:27:53,334 INFO Checking CKQN8P_13 (prefix)
+2026-09-04 20:27:53,366 INFO Finished CKQN8P_12: 1000 records examined
+2026-09-04 20:27:53,382 INFO Checking CKQN8P_14 (prefix)
+2026-09-04 20:27:53,412 INFO Finished CKQN8P_13: 1000 records examined
+2026-09-04 20:27:53,416 INFO Checking CKQN8P_15 (prefix)
+2026-09-04 20:27:53,437 INFO Finished CKQN8P_14: 1000 records examined
+2026-09-04 20:27:53,448 INFO Checking CKQN8P_16 (prefix)
+2026-09-04 20:27:53,468 INFO Finished CKQN8P_15: 1000 records examined
+2026-09-04 20:27:53,491 INFO Finished CKQN8P_16: 1000 records examined
+2026-09-04 20:27:53,664 INFO Outputs: /mnt/c/Users/arthu/Downloads/Biofísica_lab_Transcriptômica/results/00_inventory/linux_prefix_verified

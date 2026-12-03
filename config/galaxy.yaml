@@ -1,0 +1,55 @@
+# Configuração de destino e arquivos; este YAML não é um workflow Galaxy .ga.
+project: CKQN8P
+server: https://usegalaxy.org
+server_confirmed_by_user: 2026-09-06
+execution_location: galaxy
+sample_manifest: config/samples.tsv
+frozen_manifest: galaxy/metadata/samples_frozen_v1.tsv
+upload_manifest: galaxy/upload_manifest.tsv
+tool_versions: galaxy/tool_versions.tsv
+parameters_document: GALAXY_PARAMETERS.md
+pilot_sample: CKQN8P_1
+reference:
+  assembly: GRCr8
+  ensembl_release: 114
+  ercc_sequences: 92
+  fasta: reference/GRCr8_Ensembl114_ERCC.fa
+  gtf: reference/GRCr8_Ensembl114_ERCC.gtf
+  bed12: reference/GRCr8_Ensembl114_ERCC.transcripts.bed
+  gene_annotation: reference/gene_annotation.tsv
+  validation: reference/validation.json
+  checksums: reference/checksums.tsv
+library:
+  layout: single_end
+  observed_read_length_bp: [50, 94]
+  umi_location: read_id_suffix
+  umi_separator: "_"
+  observed_umi_length_bp: 14
+  observation_scope: first_1000_reads_per_sample
+  independent_strandedness: TO_CONFIRM_IN_GALAXY
+deduplication:
+  tool: UMI-tools
+  method: directional
+  edit_distance_threshold: 1
+  status: explicit_independent_pilot_setting
+  vendor_tool: UMIcollapse
+statistics:
+  execution: RStudio_inside_Galaxy
+  required_edger_major: 4
+  minimum_edger_version: "4.2.0"
+  group_levels: [shCT_CT, shCT_DOX, shBclaf1_CT, shBclaf1_DOX]
+  design_if_independence_confirmed: "~ 0 + group"
+  sample_metadata: galaxy/metadata/samples_galaxy.tsv
+  named_contrasts: galaxy/metadata/contrasts_named.tsv
+  wrapper_contrasts: galaxy/metadata/contrasts_galaxy.tsv
+  filter: filterByExpr
+  normalization: TMM
+  robust: true
+  ql_legacy: false
+  fdr: 0.05
+  p_adjust: BH_per_contrast
+  exclude_gene_id_regex: "^ERCC[-_]"
+  seed: 20260901
+  biological_independence_pairing_batch: TO_CONFIRM
+  bclaf1_gene_id: TO_CONFIRM
+  analysis_code_status: ADAPT_AND_VALIDATE_IN_GALAXY_BEFORE_REAL_DATA

@@ -1,0 +1,19 @@
+# Ambiente Linux/WSL separado do R estatistico usado no Windows.
+# As versoes seguem os registros do lote/BAM sempre que disponiveis.
+name: ckqn8p-processing
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - fastqc=0.12.1
+  - fastp=0.24.0
+  - star=2.7.11b
+  - samtools=1.21
+  - subread=2.1.1
+  - umicollapse=1.1.0
+  - rseqc=5.0.4
+  - multiqc=1.32
+  - pysam
+  - pyyaml
+  - pigz

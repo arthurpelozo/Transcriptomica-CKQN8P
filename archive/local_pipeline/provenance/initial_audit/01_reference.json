@@ -1,0 +1,23 @@
+{
+  "stage": "01_reference",
+  "run_id": "initial_audit",
+  "command": [
+    "scripts/01_reference_audit.py",
+    "--run-id",
+    "initial_audit"
+  ],
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "git_commit": "NOT_A_GIT_REPOSITORY_OR_NO_COMMIT",
+  "started_utc": "2026-09-04T23:10:58.619413+00:00",
+  "inputs": {
+    "config/analysis.yaml": "bd5b362427e413946efdcc13bd8928a159c2dbfadeb0b3fe13d97d63511b554c",
+    "config/contrasts.tsv": "9829acd56812b007d06767f8d20e713d80c436aeb4347701fb25f145cc3c985c",
+    "config/samples.tsv": "20851b407c2bc0d0f112075c0980dd56d204e504d94c1e259ac7a4e374bd2df2",
+    "metadata/experiment_metadata.yaml": "b44b301431fe6c4dc75beab78fcd5ea753f647316998f38ebae174454b537da2",
+    "metadata/review_status.tsv": "f377e62a99dc9b11ebf421708888fb1fe42858259d45fa0865c3705f401facd4",
+    "scripts/00_inventory.py": "fa98085942a704970d5fead8bd478d2b65a98eca538488646f9d47ce84631613",
+    "scripts/01_reference_audit.py": "e397d7d0011b4ec18e8509cc5918b0994b09b7484fa8301014a99113778c1fb2",
+    "scripts/project_utils.py": "096f95e7a58d9515a3ef5c91902f0de0f1aaf743848ce7d90ce85d624d16cea7"
+  }
+}

@@ -1,0 +1,17 @@
+"sample_id","group","construct","dox","mycoplasma","Bclaf1_raw_count","Bclaf1_CPM","Bclaf1_logCPM"
+"CKQN8P_1","shCT_CT","shCT","CT","M_hyorhinis_detected",887.5,100.382472410589,6.65366373140768
+"CKQN8P_2","shCT_CT","shCT","CT","M_hyorhinis_detected",855.5,96.5560046018432,6.59776441491402
+"CKQN8P_3","shCT_CT","shCT","CT","M_hyorhinis_detected",535.5,84.4982573430627,6.40595692763009
+"CKQN8P_4","shCT_CT","shCT","CT","M_hyorhinis_detected",665.5,88.5805041404723,6.47378953664172
+"CKQN8P_5","shCT_DOX","shCT","DOX","M_hyorhinis_detected",577,137.487090158468,7.10629301983661
+"CKQN8P_6","shCT_DOX","shCT","DOX","M_hyorhinis_detected",485,111.947822566062,6.81053906787824
+"CKQN8P_7","shCT_DOX","shCT","DOX","M_hyorhinis_detected",444.5,109.739315972589,6.78187061080364
+"CKQN8P_8","shCT_DOX","shCT","DOX","M_hyorhinis_detected",474.5,103.563401585947,6.69853868909125
+"CKQN8P_9","shBclaf1_CT","shBclaf1","CT","not_detected",283.5,27.0715196552943,4.77458752461648
+"CKQN8P_10","shBclaf1_CT","shBclaf1","CT","not_detected",317,28.8806244309387,4.86692369027476
+"CKQN8P_11","shBclaf1_CT","shBclaf1","CT","not_detected",229.5,28.5960423474412,4.85278470614524
+"CKQN8P_12","shBclaf1_CT","shBclaf1","CT","not_detected",240,27.2649864744303,4.78474899036008
+"CKQN8P_13","shBclaf1_DOX","shBclaf1","DOX","not_detected",24,4.48686367439551,2.25899270859492
+"CKQN8P_14","shBclaf1_DOX","shBclaf1","DOX","not_detected",21.5,5.4460203395936,2.52248963565367
+"CKQN8P_15","shBclaf1_DOX","shBclaf1","DOX","not_detected",39.5,7.80129496221139,3.0181001789168
+"CKQN8P_16","shBclaf1_DOX","shBclaf1","DOX","not_detected",36,6.64217451196671,2.79532667726344

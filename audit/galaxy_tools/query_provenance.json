@@ -1,0 +1,74 @@
+{
+  "server": "https://usegalaxy.org",
+  "read_only": true,
+  "authenticated": false,
+  "jobs_executed": false,
+  "catalog_endpoint": "https://usegalaxy.org/api/tools?in_panel=false",
+  "schemas": [
+    {
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11b+galaxy1",
+      "url": "https://usegalaxy.org/api/tools/toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Frgrnastar%2Frna_star%2F2.7.11b%2Bgalaxy1?io_details=true",
+      "checked_at_utc": "2026-09-06T20:57:57.204446+00:00",
+      "path": "audit/galaxy_tools/RNA_STAR_main.json",
+      "sha256": "9d1d3f2cbc7c9554d55a66825ab66e4d0f9d19d822b6e775ae5f30cc3bf00682"
+    },
+    {
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy1",
+      "url": "https://usegalaxy.org/api/tools/toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ffeaturecounts%2Ffeaturecounts%2F2.1.1%2Bgalaxy1?io_details=true",
+      "checked_at_utc": "2026-09-06T20:57:56.252147+00:00",
+      "path": "audit/galaxy_tools/featureCounts_main.json",
+      "sha256": "7bab6e636a8ca546e06976d3d0eaa458257d877762c91d5cf305f831434f2a61"
+    },
+    {
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/umi_tools_dedup/umi_tools_dedup/1.1.6+galaxy0",
+      "url": "https://usegalaxy.org/api/tools/toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fumi_tools_dedup%2Fumi_tools_dedup%2F1.1.6%2Bgalaxy0?io_details=true",
+      "checked_at_utc": "2026-09-06T20:57:56.250188+00:00",
+      "path": "audit/galaxy_tools/UMI-tools_deduplicate_main.json",
+      "sha256": "2c92df9807511d107b7b3fcfd63107dc5afb17aed4894902728709ea3af8d9a1"
+    },
+    {
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.24.0+galaxy4",
+      "url": "https://usegalaxy.org/api/tools/toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ffastp%2Ffastp%2F0.24.0%2Bgalaxy4?io_details=true",
+      "checked_at_utc": "2026-09-06T20:57:56.232618+00:00",
+      "path": "audit/galaxy_tools/fastp_main.json",
+      "sha256": "31bf9c14fe0f7a4dff8bedc58e688027c1691d6dc44d6d751967e4e601271da1"
+    },
+    {
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.36.0+galaxy7",
+      "url": "https://usegalaxy.org/api/tools/toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fedger%2Fedger%2F3.36.0%2Bgalaxy7?io_details=true",
+      "checked_at_utc": "2026-09-06T20:57:56.864670+00:00",
+      "path": "audit/galaxy_tools/edgeR_main.json",
+      "sha256": "d5331f15922bb6d9a4173cc6cafe0ad43a87621c6e1e95a871af36686f9089f2"
+    },
+    {
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_infer_experiment/5.0.3+galaxy0",
+      "url": "https://usegalaxy.org/api/tools/toolshed.g2.bx.psu.edu%2Frepos%2Fnilesh%2Frseqc%2Frseqc_infer_experiment%2F5.0.3%2Bgalaxy0?io_details=true",
+      "checked_at_utc": "2026-09-06T20:57:56.714799+00:00",
+      "path": "audit/galaxy_tools/Infer_Experiment_main.json",
+      "sha256": "b21cd1a5662fd6082c63212c4088bbb40618208dcb77ff344fae0f1c7997c9a0"
+    },
+    {
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+      "url": "https://usegalaxy.org/api/tools/toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffastqc%2Ffastqc%2F0.74%2Bgalaxy1?io_details=true",
+      "checked_at_utc": "2026-09-06T20:57:56.739855+00:00",
+      "path": "audit/galaxy_tools/FastQC_main.json",
+      "sha256": "1649e074e963afb70c39801f2755c3ddff22301afa1ea89aac607aa206c5c515"
+    },
+    {
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.35+galaxy2",
+      "url": "https://usegalaxy.org/api/tools/toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fmultiqc%2Fmultiqc%2F1.35%2Bgalaxy2?io_details=true",
+      "checked_at_utc": "2026-09-06T20:59:06.299881+00:00",
+      "path": "audit/galaxy_tools/MultiQC_main.json",
+      "sha256": "01ddd4b86e7c02caaded2e9a89b5ff7993c7ef8643742fee4909426cba73570e"
+    },
+    {
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/enis/interactive_tool_rstudio_bioconductor/interactive_tool_rstudio_bioconductor/4.6.0+3.23.galaxy0",
+      "url": "https://usegalaxy.org/api/tools/toolshed.g2.bx.psu.edu%2Frepos%2Fenis%2Finteractive_tool_rstudio_bioconductor%2Finteractive_tool_rstudio_bioconductor%2F4.6.0%2B3.23.galaxy0?io_details=true",
+      "checked_at_utc": "2026-09-06T20:59:06.922103+00:00",
+      "path": "audit/galaxy_tools/RStudio_main.json",
+      "sha256": "f4ddb39421447f3fc012e1ef0b4f1c36687ad3e0febca44ce854291094f36157"
+    }
+  ],
+  "upstream_wrappers": "https://github.com/galaxyproject/tools-iuc/tree/main/tools",
+  "limit": "Installed metadata/form schemas verified; no authenticated Galaxy job was run."
+}

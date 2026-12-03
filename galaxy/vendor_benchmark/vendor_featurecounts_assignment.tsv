@@ -1,0 +1,65 @@
+sample_id	series	category	records
+CKQN8P_1	CKQN8P_1_dedup	Assigned	7157816.0
+CKQN8P_1	CKQN8P_1_dedup	Unassigned: Mapping Quality	722660.0
+CKQN8P_1	CKQN8P_1_dedup	Unassigned: No Features	2082951.0
+CKQN8P_1	CKQN8P_1_dedup	Unassigned: Overlapping Length	12050.0
+CKQN8P_2	CKQN8P_2_dedup	Assigned	7142962.0
+CKQN8P_2	CKQN8P_2_dedup	Unassigned: Mapping Quality	705379.0
+CKQN8P_2	CKQN8P_2_dedup	Unassigned: No Features	2040588.0
+CKQN8P_2	CKQN8P_2_dedup	Unassigned: Overlapping Length	11980.0
+CKQN8P_3	CKQN8P_3_dedup	Assigned	5817789.0
+CKQN8P_3	CKQN8P_3_dedup	Unassigned: Mapping Quality	582650.0
+CKQN8P_3	CKQN8P_3_dedup	Unassigned: No Features	1351896.0
+CKQN8P_3	CKQN8P_3_dedup	Unassigned: Overlapping Length	8946.0
+CKQN8P_4	CKQN8P_4_dedup	Assigned	6450042.0
+CKQN8P_4	CKQN8P_4_dedup	Unassigned: Mapping Quality	615037.0
+CKQN8P_4	CKQN8P_4_dedup	Unassigned: No Features	1335037.0
+CKQN8P_4	CKQN8P_4_dedup	Unassigned: Overlapping Length	9548.0
+CKQN8P_5	CKQN8P_5_dedup	Assigned	7635528.0
+CKQN8P_5	CKQN8P_5_dedup	Unassigned: Mapping Quality	925866.0
+CKQN8P_5	CKQN8P_5_dedup	Unassigned: No Features	1325962.0
+CKQN8P_5	CKQN8P_5_dedup	Unassigned: Overlapping Length	9472.0
+CKQN8P_6	CKQN8P_6_dedup	Assigned	7628179.0
+CKQN8P_6	CKQN8P_6_dedup	Unassigned: Mapping Quality	934358.0
+CKQN8P_6	CKQN8P_6_dedup	Unassigned: No Features	1341004.0
+CKQN8P_6	CKQN8P_6_dedup	Unassigned: Overlapping Length	10132.0
+CKQN8P_7	CKQN8P_7_dedup	Assigned	6799226.0
+CKQN8P_7	CKQN8P_7_dedup	Unassigned: Mapping Quality	831419.0
+CKQN8P_7	CKQN8P_7_dedup	Unassigned: No Features	1226575.0
+CKQN8P_7	CKQN8P_7_dedup	Unassigned: Overlapping Length	9073.0
+CKQN8P_8	CKQN8P_8_dedup	Assigned	7761235.0
+CKQN8P_8	CKQN8P_8_dedup	Unassigned: Mapping Quality	901406.0
+CKQN8P_8	CKQN8P_8_dedup	Unassigned: No Features	1381351.0
+CKQN8P_8	CKQN8P_8_dedup	Unassigned: Overlapping Length	10706.0
+CKQN8P_9	CKQN8P_9_dedup	Assigned	8557220.0
+CKQN8P_9	CKQN8P_9_dedup	Unassigned: Mapping Quality	854495.0
+CKQN8P_9	CKQN8P_9_dedup	Unassigned: No Features	2049676.0
+CKQN8P_9	CKQN8P_9_dedup	Unassigned: Overlapping Length	14736.0
+CKQN8P_10	CKQN8P_10_dedup	Assigned	9005556.0
+CKQN8P_10	CKQN8P_10_dedup	Unassigned: Mapping Quality	880761.0
+CKQN8P_10	CKQN8P_10_dedup	Unassigned: No Features	2357901.0
+CKQN8P_10	CKQN8P_10_dedup	Unassigned: Overlapping Length	15807.0
+CKQN8P_11	CKQN8P_11_dedup	Assigned	7294720.0
+CKQN8P_11	CKQN8P_11_dedup	Unassigned: Mapping Quality	793415.0
+CKQN8P_11	CKQN8P_11_dedup	Unassigned: No Features	1431652.0
+CKQN8P_11	CKQN8P_11_dedup	Unassigned: Overlapping Length	12075.0
+CKQN8P_12	CKQN8P_12_dedup	Assigned	7343283.0
+CKQN8P_12	CKQN8P_12_dedup	Unassigned: Mapping Quality	748687.0
+CKQN8P_12	CKQN8P_12_dedup	Unassigned: No Features	1819452.0
+CKQN8P_12	CKQN8P_12_dedup	Unassigned: Overlapping Length	12611.0
+CKQN8P_13	CKQN8P_13_dedup	Assigned	8336440.0
+CKQN8P_13	CKQN8P_13_dedup	Unassigned: Mapping Quality	1084585.0
+CKQN8P_13	CKQN8P_13_dedup	Unassigned: No Features	1482704.0
+CKQN8P_13	CKQN8P_13_dedup	Unassigned: Overlapping Length	12640.0
+CKQN8P_14	CKQN8P_14_dedup	Assigned	6318670.0
+CKQN8P_14	CKQN8P_14_dedup	Unassigned: Mapping Quality	830408.0
+CKQN8P_14	CKQN8P_14_dedup	Unassigned: No Features	1076263.0
+CKQN8P_14	CKQN8P_14_dedup	Unassigned: Overlapping Length	8870.0
+CKQN8P_15	CKQN8P_15_dedup	Assigned	7714057.0
+CKQN8P_15	CKQN8P_15_dedup	Unassigned: Mapping Quality	1037241.0
+CKQN8P_15	CKQN8P_15_dedup	Unassigned: No Features	1425658.0
+CKQN8P_15	CKQN8P_15_dedup	Unassigned: Overlapping Length	11584.0
+CKQN8P_16	CKQN8P_16_dedup	Assigned	8323468.0
+CKQN8P_16	CKQN8P_16_dedup	Unassigned: Mapping Quality	1108464.0
+CKQN8P_16	CKQN8P_16_dedup	Unassigned: No Features	1514771.0
+CKQN8P_16	CKQN8P_16_dedup	Unassigned: Overlapping Length	12362.0

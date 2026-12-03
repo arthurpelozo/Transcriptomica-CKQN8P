@@ -1,0 +1,24 @@
+CKQN8P - C3 comparison
+
+Formal comparison:
+shBclaf1_DOX - shCT_DOX
+
+Genes tested: 12232
+Genes FDR < 0.05: 6957
+Higher in shBclaf1_DOX: 3418
+Lower in shBclaf1_DOX: 3539
+Genes FDR < 0.05 and |log2FC| >= 1: 2661
+
+Hallmark pathways FDR < 0.05: 19
+Positive Hallmark NES: 5
+Negative Hallmark NES: 14
+
+Top Hallmark results: EPITHELIAL_MESENCHYMAL_TRANSITION, MYC_TARGETS_V1, MYOGENESIS, APICAL_JUNCTION, UV_RESPONSE_DN, MYC_TARGETS_V2, GLYCOLYSIS, ANGIOGENESIS, E2F_TARGETS, HYPOXIA
+
+Interpretation of sign:
+logFC > 0 = higher expression in shBclaf1_DOX.
+logFC < 0 = higher expression in shCT_DOX.
+
+IMPORTANT LIMITATION:
+shCT samples were M. hyorhinis-positive, whereas shBclaf1 samples had no detected Mycoplasma. 
+Therefore C3 is a valid statistical comparison between the two experimental backgrounds under DOX, but cannot be uniquely attributed to Bclaf1.

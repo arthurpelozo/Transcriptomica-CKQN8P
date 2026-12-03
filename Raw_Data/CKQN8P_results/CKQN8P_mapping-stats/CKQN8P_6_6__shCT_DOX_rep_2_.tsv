@@ -1,0 +1,12 @@
+Metric	Value
+Input Reads	19803739
+Mapped Reads	15798826
+Unmapped Reads	3935345
+Unique Mapped Reads	13600385
+Multiple Mapped Reads	2198441
+Mapping Rate	79.77698554803212
+Dedup Mapped Reads	7520044
+Dedup Unmapped Reads	0
+Dedup Uniquely Mapped Reads	6399531
+Dedup Multi Mapped Reads	1120513
+Dedup Mapped Reads Rate	37.972849470496456

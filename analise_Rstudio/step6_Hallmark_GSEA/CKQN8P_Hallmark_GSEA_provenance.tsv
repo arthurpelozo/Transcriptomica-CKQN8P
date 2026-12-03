@@ -1,0 +1,18 @@
+parameter	value
+analysis	Hallmark fgseaMultilevel
+ranking	sign(logFC)*sqrt(F)
+species	Rattus norvegicus
+db_species	HS
+collection	H
+msigdbr_version	25.1.1
+msigdb_version	2025.1.Hs
+fgsea_version	1.36.0
+tested_edgeR_genes	12232
+hallmark_genes_in_tested_universe	3008
+coverage_percent	24.5912361020275
+raw_hallmark_sets	50
+hallmark_sets_after_filter	49
+minSize	15
+maxSize	500
+eps	0
+seed	20260924

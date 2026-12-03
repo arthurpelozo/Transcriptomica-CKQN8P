@@ -1,0 +1,15 @@
+metric	value
+Bclaf1_CPM_shCT_CT	92.5043096239917
+Bclaf1_CPM_shCT_DOX	115.684407570767
+Bclaf1_CPM_shBclaf1_CT	27.9532932270261
+Bclaf1_CPM_shBclaf1_DOX	6.0940883720418
+Bclaf1_reduction_CT_percent	69.7816314281468
+Bclaf1_reduction_DOX_percent	94.7321436829644
+Pearson_C1_vs_C4	0.915611337919036
+Spearman_C1_vs_C4	0.923140853738948
+sig_both_C1_C4	9254
+sig_both_same_direction	9038
+sig_both_opposite_direction	216
+C5_FDR05	3493
+C5_FDR05_FC2	853
+Bclaf1_rank_C5	8

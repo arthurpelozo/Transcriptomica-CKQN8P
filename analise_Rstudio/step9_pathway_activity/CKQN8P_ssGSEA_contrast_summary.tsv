@@ -1,0 +1,16 @@
+contrast	collection	tested	FDR05_within_collection	positive_within	negative_within	FDR05_global
+C1_DOX_in_shCT	Hallmark	49	43	18	25	43
+C1_DOX_in_shCT	Reactome	898	840	229	611	839
+C1_DOX_in_shCT	KEGG_MEDICUS	112	99	33	66	99
+C2_shBclaf1_vs_shCT_at_CT	Hallmark	49	40	10	30	40
+C2_shBclaf1_vs_shCT_at_CT	Reactome	898	586	315	271	588
+C2_shBclaf1_vs_shCT_at_CT	KEGG_MEDICUS	112	74	31	43	74
+C3_shBclaf1_vs_shCT_at_DOX	Hallmark	49	38	14	24	38
+C3_shBclaf1_vs_shCT_at_DOX	Reactome	898	688	408	280	688
+C3_shBclaf1_vs_shCT_at_DOX	KEGG_MEDICUS	112	90	54	36	90
+C4_DOX_in_shBclaf1	Hallmark	49	47	21	26	47
+C4_DOX_in_shBclaf1	Reactome	898	812	224	588	812
+C4_DOX_in_shBclaf1	KEGG_MEDICUS	112	99	38	61	99
+C5_interaction	Hallmark	49	17	13	4	19
+C5_interaction	Reactome	898	367	262	105	370
+C5_interaction	KEGG_MEDICUS	112	66	49	17	63

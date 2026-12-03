@@ -1,0 +1,8 @@
+{
+  "file": "galaxy/metadata/samples_frozen_v1.tsv",
+  "sha256": "20851b407c2bc0d0f112075c0980dd56d204e504d94c1e259ac7a4e374bd2df2",
+  "source": "config/samples.tsv",
+  "sample_count": 16,
+  "experimental_review": "PENDING",
+  "independence_pairing_batch": "TO_CONFIRM"
+}

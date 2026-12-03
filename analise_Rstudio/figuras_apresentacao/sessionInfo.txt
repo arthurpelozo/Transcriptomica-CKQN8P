@@ -1,0 +1,35 @@
+R version 4.5.1 (2025-06-13 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Portuguese_Brazil.utf8  LC_CTYPE=Portuguese_Brazil.utf8   
+[3] LC_MONETARY=Portuguese_Brazil.utf8 LC_NUMERIC=C                      
+[5] LC_TIME=Portuguese_Brazil.utf8    
+
+time zone: America/Sao_Paulo
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] edgeR_4.8.0     limma_3.66.0    ggraph_2.2.2    igraph_2.2.1   
+ [5] scales_1.4.0    tidyr_1.3.1     dplyr_1.1.4     patchwork_1.3.2
+ [9] ggrepel_0.9.8   ggplot2_4.0.1  
+
+loaded via a namespace (and not attached):
+ [1] gtable_0.3.6       compiler_4.5.1     tidyselect_1.2.1   Rcpp_1.1.0        
+ [5] gridExtra_2.3      textshaping_1.0.4  systemfonts_1.3.1  statmod_1.5.1     
+ [9] fastmap_1.2.0      lattice_0.22-7     R6_2.6.1           labeling_0.4.3    
+[13] generics_0.1.4     viridis_0.6.5      graphlayouts_1.2.5 MASS_7.3-65       
+[17] polyclip_1.10-7    tibble_3.3.0       pillar_1.11.1      RColorBrewer_1.1-3
+[21] rlang_1.1.6        cachem_1.1.0       S7_0.2.1           viridisLite_0.4.2 
+[25] memoise_2.0.1      cli_3.6.5          withr_3.0.2        magrittr_2.0.4    
+[29] tweenr_2.0.3       locfit_1.5-9.12    grid_4.5.1         ggforce_0.5.0     
+[33] lifecycle_1.0.4    vctrs_0.6.5        glue_1.8.0         farver_2.1.2      
+[37] ragg_1.5.0         tidygraph_1.3.1    purrr_1.2.0        tools_4.5.1       
+[41] pkgconfig_2.0.3   

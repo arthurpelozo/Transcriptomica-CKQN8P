@@ -1,0 +1,177 @@
+sample_id	metric	value	unit	source_path
+CKQN8P_1	Input Reads	19713741.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv
+CKQN8P_1	Mapped Reads	15324591.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv
+CKQN8P_1	Unmapped Reads	4305430.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv
+CKQN8P_1	Unique Mapped Reads	13802226.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv
+CKQN8P_1	Multiple Mapped Reads	1522365.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv
+CKQN8P_1	Mapping Rate	77.7355804765823	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv
+CKQN8P_1	Dedup Mapped Reads	8190609.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv
+CKQN8P_1	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv
+CKQN8P_1	Dedup Uniquely Mapped Reads	7336504.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv
+CKQN8P_1	Dedup Multi Mapped Reads	854105.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv
+CKQN8P_1	Dedup Mapped Reads Rate	41.54771537274432	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_1_1__shCT_CT_rep_1_.tsv
+CKQN8P_2	Input Reads	18808578.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv
+CKQN8P_2	Mapped Reads	14816031.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv
+CKQN8P_2	Unmapped Reads	3914757.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv
+CKQN8P_2	Unique Mapped Reads	13363720.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv
+CKQN8P_2	Multiple Mapped Reads	1452311.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv
+CKQN8P_2	Mapping Rate	78.772733377292	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv
+CKQN8P_2	Dedup Mapped Reads	8162938.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv
+CKQN8P_2	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv
+CKQN8P_2	Dedup Uniquely Mapped Reads	7328471.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv
+CKQN8P_2	Dedup Multi Mapped Reads	834467.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv
+CKQN8P_2	Dedup Mapped Reads Rate	43.40008053772061	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_2_2__shCT_CT_rep_2_.tsv
+CKQN8P_3	Input Reads	19513219.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv
+CKQN8P_3	Mapped Reads	13368682.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv
+CKQN8P_3	Unmapped Reads	6082304.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv
+CKQN8P_3	Unique Mapped Reads	11711466.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv
+CKQN8P_3	Multiple Mapped Reads	1657216.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv
+CKQN8P_3	Mapping Rate	68.51090022614926	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv
+CKQN8P_3	Dedup Mapped Reads	6109082.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv
+CKQN8P_3	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv
+CKQN8P_3	Dedup Uniquely Mapped Reads	5309953.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv
+CKQN8P_3	Dedup Multi Mapped Reads	799129.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv
+CKQN8P_3	Dedup Mapped Reads Rate	31.307402433191573	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_3_3__shCT_CT_rep_3_.tsv
+CKQN8P_4	Input Reads	19025973.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv
+CKQN8P_4	Mapped Reads	14358026.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv
+CKQN8P_4	Unmapped Reads	4605719.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv
+CKQN8P_4	Unique Mapped Reads	12841834.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv
+CKQN8P_4	Multiple Mapped Reads	1516192.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv
+CKQN8P_4	Mapping Rate	75.46539669745142	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv
+CKQN8P_4	Dedup Mapped Reads	6859710.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv
+CKQN8P_4	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv
+CKQN8P_4	Dedup Uniquely Mapped Reads	6107515.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv
+CKQN8P_4	Dedup Multi Mapped Reads	752195.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv
+CKQN8P_4	Dedup Mapped Reads Rate	36.05445040839698	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_4_4__shCT_CT_rep_4_.tsv
+CKQN8P_5	Input Reads	20040420.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv
+CKQN8P_5	Mapped Reads	14835939.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv
+CKQN8P_5	Unmapped Reads	5134191.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv
+CKQN8P_5	Unique Mapped Reads	12558140.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv
+CKQN8P_5	Multiple Mapped Reads	2277799.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv
+CKQN8P_5	Mapping Rate	74.03008020789984	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv
+CKQN8P_5	Dedup Mapped Reads	7331301.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv
+CKQN8P_5	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv
+CKQN8P_5	Dedup Uniquely Mapped Reads	6124297.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv
+CKQN8P_5	Dedup Multi Mapped Reads	1207004.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv
+CKQN8P_5	Dedup Mapped Reads Rate	36.58257162275042	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_5_5__shCT_DOX_rep_1_.tsv
+CKQN8P_6	Input Reads	19803739.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv
+CKQN8P_6	Mapped Reads	15798826.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv
+CKQN8P_6	Unmapped Reads	3935345.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv
+CKQN8P_6	Unique Mapped Reads	13600385.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv
+CKQN8P_6	Multiple Mapped Reads	2198441.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv
+CKQN8P_6	Mapping Rate	79.77698554803212	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv
+CKQN8P_6	Dedup Mapped Reads	7520044.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv
+CKQN8P_6	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv
+CKQN8P_6	Dedup Uniquely Mapped Reads	6399531.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv
+CKQN8P_6	Dedup Multi Mapped Reads	1120513.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv
+CKQN8P_6	Dedup Mapped Reads Rate	37.972849470496456	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_6_6__shCT_DOX_rep_2_.tsv
+CKQN8P_7	Input Reads	19897750.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv
+CKQN8P_7	Mapped Reads	15594718.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv
+CKQN8P_7	Unmapped Reads	4234159.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv
+CKQN8P_7	Unique Mapped Reads	13580012.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv
+CKQN8P_7	Multiple Mapped Reads	2014706.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv
+CKQN8P_7	Mapping Rate	78.37427849882525	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv
+CKQN8P_7	Dedup Mapped Reads	6857486.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv
+CKQN8P_7	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv
+CKQN8P_7	Dedup Uniquely Mapped Reads	5916292.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv
+CKQN8P_7	Dedup Multi Mapped Reads	941194.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv
+CKQN8P_7	Dedup Mapped Reads Rate	34.46362528426581	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_7_7__shCT_DOX_rep_3_.tsv
+CKQN8P_8	Input Reads	18727330.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv
+CKQN8P_8	Mapped Reads	15135122.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv
+CKQN8P_8	Unmapped Reads	3530071.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv
+CKQN8P_8	Unique Mapped Reads	13195920.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv
+CKQN8P_8	Multiple Mapped Reads	1939202.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv
+CKQN8P_8	Mapping Rate	80.8183654583969	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv
+CKQN8P_8	Dedup Mapped Reads	7827953.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv
+CKQN8P_8	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv
+CKQN8P_8	Dedup Uniquely Mapped Reads	6772811.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv
+CKQN8P_8	Dedup Multi Mapped Reads	1055142.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv
+CKQN8P_8	Dedup Mapped Reads Rate	41.79962119533324	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_8_8__shCT_DOX_rep_4_.tsv
+CKQN8P_9	Input Reads	20270236.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv
+CKQN8P_9	Mapped Reads	19702976.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv
+CKQN8P_9	Unmapped Reads	504823.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv
+CKQN8P_9	Unique Mapped Reads	17500252.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv
+CKQN8P_9	Multiple Mapped Reads	2202724.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv
+CKQN8P_9	Mapping Rate	97.20151260202398	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv
+CKQN8P_9	Dedup Mapped Reads	9279475.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv
+CKQN8P_9	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv
+CKQN8P_9	Dedup Uniquely Mapped Reads	8191521.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv
+CKQN8P_9	Dedup Multi Mapped Reads	1087954.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv
+CKQN8P_9	Dedup Mapped Reads Rate	45.778820730059586	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_9_9__shBclaf1_CT_rep_1_.tsv
+CKQN8P_10	Input Reads	19350108.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv
+CKQN8P_10	Mapped Reads	18760150.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv
+CKQN8P_10	Unmapped Reads	528170.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv
+CKQN8P_10	Unique Mapped Reads	16642293.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv
+CKQN8P_10	Multiple Mapped Reads	2117857.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv
+CKQN8P_10	Mapping Rate	96.95113846393002	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv
+CKQN8P_10	Dedup Mapped Reads	9917066.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv
+CKQN8P_10	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv
+CKQN8P_10	Dedup Uniquely Mapped Reads	8754117.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv
+CKQN8P_10	Dedup Multi Mapped Reads	1162949.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv
+CKQN8P_10	Dedup Mapped Reads Rate	51.250701029679	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_10_10__shBclaf1_CT_rep_2_.tsv
+CKQN8P_11	Input Reads	18936922.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv
+CKQN8P_11	Mapped Reads	18247218.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv
+CKQN8P_11	Unmapped Reads	630118.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv
+CKQN8P_11	Unique Mapped Reads	16004655.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv
+CKQN8P_11	Multiple Mapped Reads	2242563.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv
+CKQN8P_11	Mapping Rate	96.35788751730614	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv
+CKQN8P_11	Dedup Mapped Reads	7507145.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv
+CKQN8P_11	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv
+CKQN8P_11	Dedup Uniquely Mapped Reads	6511194.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv
+CKQN8P_11	Dedup Multi Mapped Reads	995951.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv
+CKQN8P_11	Dedup Mapped Reads Rate	39.64289972784384	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_11_11__shBclaf1_CT_rep_3_.tsv
+CKQN8P_12	Input Reads	19581542.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv
+CKQN8P_12	Mapped Reads	19006365.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv
+CKQN8P_12	Unmapped Reads	512124.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv
+CKQN8P_12	Unique Mapped Reads	16918368.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv
+CKQN8P_12	Multiple Mapped Reads	2087997.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv
+CKQN8P_12	Mapping Rate	97.06265727183283	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv
+CKQN8P_12	Dedup Mapped Reads	8024121.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv
+CKQN8P_12	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv
+CKQN8P_12	Dedup Uniquely Mapped Reads	7088600.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv
+CKQN8P_12	Dedup Multi Mapped Reads	935521.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv
+CKQN8P_12	Dedup Mapped Reads Rate	40.97798324565042	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_12_12__shBclaf1_CT_rep_4_.tsv
+CKQN8P_13	Input Reads	19037727.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv
+CKQN8P_13	Mapped Reads	18374024.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv
+CKQN8P_13	Unmapped Reads	609340.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv
+CKQN8P_13	Unique Mapped Reads	15738790.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv
+CKQN8P_13	Multiple Mapped Reads	2635234.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv
+CKQN8P_13	Mapping Rate	96.51374872641045	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv
+CKQN8P_13	Dedup Mapped Reads	8295964.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv
+CKQN8P_13	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv
+CKQN8P_13	Dedup Uniquely Mapped Reads	7044804.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv
+CKQN8P_13	Dedup Multi Mapped Reads	1251160.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv
+CKQN8P_13	Dedup Mapped Reads Rate	43.576441662389634	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_13_13__shBclaf1_DOX_rep_1_.tsv
+CKQN8P_14	Input Reads	15173883.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv
+CKQN8P_14	Mapped Reads	14491140.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv
+CKQN8P_14	Unmapped Reads	639466.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv
+CKQN8P_14	Unique Mapped Reads	12173791.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv
+CKQN8P_14	Multiple Mapped Reads	2317349.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv
+CKQN8P_14	Mapping Rate	95.5005386557943	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv
+CKQN8P_14	Dedup Mapped Reads	6066930.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv
+CKQN8P_14	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv
+CKQN8P_14	Dedup Uniquely Mapped Reads	5034708.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv
+CKQN8P_14	Dedup Multi Mapped Reads	1032222.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv
+CKQN8P_14	Dedup Mapped Reads Rate	39.982712401301626	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_14_14__shBclaf1_DOX_rep_2_.tsv
+CKQN8P_15	Input Reads	18580476.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv
+CKQN8P_15	Mapped Reads	17823475.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv
+CKQN8P_15	Unmapped Reads	702726.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv
+CKQN8P_15	Unique Mapped Reads	15206214.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv
+CKQN8P_15	Multiple Mapped Reads	2617261.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv
+CKQN8P_15	Mapping Rate	95.92582558164817	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv
+CKQN8P_15	Dedup Mapped Reads	7678214.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv
+CKQN8P_15	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv
+CKQN8P_15	Dedup Uniquely Mapped Reads	6487041.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv
+CKQN8P_15	Dedup Multi Mapped Reads	1191173.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv
+CKQN8P_15	Dedup Mapped Reads Rate	41.32409740202566	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_15_15__shBclaf1_DOX_rep_3_.tsv
+CKQN8P_16	Input Reads	19883392.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv
+CKQN8P_16	Mapped Reads	19100141.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv
+CKQN8P_16	Unmapped Reads	723508.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv
+CKQN8P_16	Unique Mapped Reads	16186390.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv
+CKQN8P_16	Multiple Mapped Reads	2913751.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv
+CKQN8P_16	Mapping Rate	96.060777758644	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv
+CKQN8P_16	Dedup Mapped Reads	8182013.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv
+CKQN8P_16	Dedup Unmapped Reads	0.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv
+CKQN8P_16	Dedup Uniquely Mapped Reads	6859911.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv
+CKQN8P_16	Dedup Multi Mapped Reads	1322102.0	reads	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv
+CKQN8P_16	Dedup Mapped Reads Rate	41.149985877661116	percent	Raw_Data/CKQN8P_results/CKQN8P_mapping-stats/CKQN8P_16_16__shBclaf1_DOX_rep_4_.tsv

@@ -1,0 +1,20 @@
+parameter	value
+analysis	Reactome + KEGG fgseaMultilevel
+ranking	sign(logFC)*sqrt(F)
+species	Rattus norvegicus
+db_species	HS
+MSigDB_Reactome	2025.1.Hs
+MSigDB_KEGG	2025.1.Hs
+Reactome_subcollection	CP:REACTOME
+KEGG_subcollection	CP:KEGG_MEDICUS
+msigdbr_version	25.1.1
+fgsea_version	1.36.0
+edgeR_universe	12232
+minSize	15
+maxSize	500
+eps	0
+nproc	1
+Reactome_seed_base	20261000
+KEGG_seed_base	20262000
+primary_focus	C3 = shBclaf1_DOX - shCT_DOX
+interaction_focus	C5 = differential DOX response between experimental backgrounds

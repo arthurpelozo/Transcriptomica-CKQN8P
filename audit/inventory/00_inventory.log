@@ -1,0 +1,33 @@
+2026-09-04 20:16:17,914 INFO Checking CKQN8P_1 (complete FASTQ)
+2026-09-04 20:16:17,915 INFO Checking CKQN8P_2 (complete FASTQ)
+2026-09-04 20:20:00,337 INFO Finished CKQN8P_2: 19401271 records examined
+2026-09-04 20:20:00,337 INFO Checking CKQN8P_3 (complete FASTQ)
+2026-09-04 20:20:04,208 INFO Finished CKQN8P_1: 20298921 records examined
+2026-09-04 20:20:04,209 INFO Checking CKQN8P_4 (complete FASTQ)
+2026-09-04 20:23:45,815 INFO Finished CKQN8P_4: 19627083 records examined
+2026-09-04 20:23:45,815 INFO Checking CKQN8P_5 (complete FASTQ)
+2026-09-04 20:23:48,246 INFO Finished CKQN8P_3: 20142911 records examined
+2026-09-04 20:23:48,247 INFO Checking CKQN8P_6 (complete FASTQ)
+2026-09-04 20:27:36,630 INFO Finished CKQN8P_6: 20364748 records examined
+2026-09-04 20:27:36,630 INFO Checking CKQN8P_7 (complete FASTQ)
+2026-09-04 20:27:38,644 INFO Finished CKQN8P_5: 20651675 records examined
+2026-09-04 20:27:38,644 INFO Checking CKQN8P_8 (complete FASTQ)
+2026-09-04 20:31:17,613 INFO Finished CKQN8P_8: 19309301 records examined
+2026-09-04 20:31:17,614 INFO Checking CKQN8P_9 (complete FASTQ)
+2026-09-04 20:31:31,081 INFO Finished CKQN8P_7: 20526098 records examined
+2026-09-04 20:31:31,081 INFO Checking CKQN8P_10 (complete FASTQ)
+2026-09-04 20:35:15,933 INFO Finished CKQN8P_9: 20775608 records examined
+2026-09-04 20:35:15,934 INFO Checking CKQN8P_11 (complete FASTQ)
+2026-09-04 20:35:24,754 INFO Finished CKQN8P_10: 19865928 records examined
+2026-09-04 20:35:24,754 INFO Checking CKQN8P_12 (complete FASTQ)
+2026-09-04 20:39:05,387 INFO Finished CKQN8P_12: 20043953 records examined
+2026-09-04 20:39:05,387 INFO Checking CKQN8P_13 (complete FASTQ)
+2026-09-04 20:39:05,835 INFO Finished CKQN8P_11: 19322296 records examined
+2026-09-04 20:39:05,835 INFO Checking CKQN8P_14 (complete FASTQ)
+2026-09-04 20:42:12,643 INFO Finished CKQN8P_14: 15543348 records examined
+2026-09-04 20:42:12,646 INFO Checking CKQN8P_15 (complete FASTQ)
+2026-09-04 20:42:38,371 INFO Finished CKQN8P_13: 19571000 records examined
+2026-09-04 20:42:38,372 INFO Checking CKQN8P_16 (complete FASTQ)
+2026-09-04 20:45:47,334 INFO Finished CKQN8P_15: 19007438 records examined
+2026-09-04 20:46:11,546 INFO Finished CKQN8P_16: 20362649 records examined
+2026-09-04 20:46:11,635 INFO Outputs: C:\Users\arthu\Downloads\Biofísica_lab_Transcriptômica\results\00_inventory\initial_validated

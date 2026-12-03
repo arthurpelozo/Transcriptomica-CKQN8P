@@ -1,0 +1,33 @@
+sample_id	role	reference_count	dictionary_sha256	ercc_references	genome_dir	records_examined	suffix_lengths	umi_tag_records
+CKQN8P_1	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_1	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_2	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_2	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_3	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_3	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_4	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_4	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_5	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_5	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_6	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_6	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_7	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_7	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_8	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_8	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_9	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_9	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_10	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_10	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_11	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_11	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_12	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_12	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_13	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_13	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_14	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_14	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_15	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_15	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0
+CKQN8P_16	dedup_mapped	169	cb1e28a56dc5e40736a58ae6826efa52bc4005d9b5139019197e15d50d025cf3	92	rattus_norvegicus_GRCr8_114_ERCC.STAR.index	1000	"{""14"": 1000}"	0
+CKQN8P_16	unmapped	0	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	0		1000	"{""14"": 1000}"	0

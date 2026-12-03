@@ -1,0 +1,3 @@
+collection	pathways_in_common	pearson_C1_C4	spearman_C1_C4	significant_both	same_direction_both	opposite_direction_both
+Reactome	898	0.906036970172549	0.940542513762013	261	261	0
+KEGG_MEDICUS	112	0.926348074316747	0.916080451375097	15	15	0

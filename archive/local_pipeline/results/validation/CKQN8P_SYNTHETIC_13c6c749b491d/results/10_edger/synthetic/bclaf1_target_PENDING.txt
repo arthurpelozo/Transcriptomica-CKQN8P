@@ -1,0 +1,1 @@
+Bclaf1: gene_id ainda nao confirmado por GTF/coordenadas/alvo do shRNA. Nao inferido por simbolo.

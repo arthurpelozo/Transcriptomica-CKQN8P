@@ -1,0 +1,47 @@
+[
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11b+galaxy1",
+    "name": "RNA STAR",
+    "version": "2.7.11b+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy1",
+    "name": "featureCounts",
+    "version": "2.1.1+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/umi_tools_dedup/umi_tools_dedup/1.1.6+galaxy0",
+    "name": "UMI-tools deduplicate",
+    "version": "1.1.6+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.24.0+galaxy4",
+    "name": "fastp",
+    "version": "0.24.0+galaxy4"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.36.0+galaxy7",
+    "name": "edgeR",
+    "version": "3.36.0+galaxy7"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_infer_experiment/5.0.3+galaxy0",
+    "name": "Infer Experiment",
+    "version": "5.0.3+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "name": "FastQC",
+    "version": "0.74+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.35+galaxy2",
+    "name": "MultiQC",
+    "version": "1.35+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/enis/interactive_tool_rstudio_bioconductor/interactive_tool_rstudio_bioconductor/4.6.0+3.23.galaxy0",
+    "name": "RStudio",
+    "version": "4.6.0+3.23.galaxy0"
+  }
+]

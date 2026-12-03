@@ -1,0 +1,17 @@
+analysis_version: CKQN8P_initial_v1
+seed: 20260901
+fdr: 0.05
+group_levels: [shCT_CT, shCT_DOX, shBclaf1_CT, shBclaf1_DOX]
+design: "~ 0 + group"
+normalization: TMM
+robust: true
+# Explicitly freeze edgeR's improved v4 QL implementation (requires >=4.2).
+ql_legacy: false
+prior_count_logcpm: 2
+# Descriptive effect-size subsets only; do not change the primary FDR definition.
+effect_size_subsets: [0.5849625007211562, 1]
+exclude_gene_id_regex: "^ERCC[-_]"
+counts_path: results/07_counts/count_matrix.tsv
+annotation_path: results/07_counts/gene_annotation.tsv
+count_provenance_path: results/07_counts/count_provenance.tsv
+bclaf1_gene_id: TO_CONFIRM

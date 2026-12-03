@@ -1,0 +1,42 @@
+Inicio setup: 2026-09-04 23:30:24 UTC
+The following package(s) will be updated:
+
+# Bioconductor 3.22 ----------------------------------------------------------
+- BiocVersion   [* -> 3.22.0]
+
+# CRAN -----------------------------------------------------------------------
+- locfit        [* -> 1.5-9.12]
+- statmod       [* -> 1.5.1]
+- yaml          [* -> 2.3.11]
+
+# https://bioc-release.r-universe.dev ----------------------------------------
+- edgeR         [* -> 4.8.0]
+- limma         [* -> 3.66.0]
+
+- Querying repositories for available source packages ... Done!
+# Downloading packages -------------------------------------------------------
+[?25l  (0/6) Downloading: edgeR, limma, yaml, BiocVersion, ...                                                                                                       [32m✔[0m BiocVersion 3.22.0                       [9 kB in 0.78s]
+  (1/6) Downloading: edgeR, limma, yaml, locfit, ...                                                                                                            [32m✔[0m edgeR 4.8.0                              [3.1 MB in 1.7s]
+  (2/6) Downloading: limma, yaml, locfit, statmod                                                                                                               [32m✔[0m limma 3.66.0                             [3.0 MB in 2.0s]
+  (3/6) Downloading: yaml, locfit, statmod                                                                                                                      [32m✔[0m locfit 1.5-9.12                          [550 kB in 10s]
+  (4/6) Downloading: yaml, statmod                                                                                                                              [32m✔[0m yaml 2.3.11                              [95 kB in 10s]
+  (5/6) Downloading: statmod                                                                                                                                    [32m✔[0m statmod 1.5.1                            [93 kB in 10s]
+                                                                                Successfully downloaded 6 packages in 11 seconds.
+
+# Installing packages --------------------------------------------------------
+                                                                                [32m✔[0m BiocVersion 3.22.0                       [installed binary]
+                                                                                [32m✔[0m locfit 1.5-9.12                          [installed binary]
+  (2/6) Installing: statmod, yaml                                                 (2/6) Installing: statmod, yaml                                                 (2/6) Installing: statmod, yaml                                                                                                                               [31m✖[0m yaml 2.3.11                             
+  (3/6) Installing: statmod                                                       (3/6) Installing: statmod                                                                                                                                     [31m✖[0m statmod 1.5.1                           
+Successfully installed 2 packages in 3.8 seconds.
+
+The following package(s) were not installed successfully:
+- [yaml]: install failed
+- [statmod]: install failed
+- [edgeR]: dependency failed (limma)
+- [limma]: dependency failed (statmod)
+You may need to manually download and install these packages.
+
+[?25hERRO: failed to install "edgeR", "limma", "statmod", "yaml"
+Log: C:/Users/arthu/Downloads/Biofísica_lab_Transcriptômica/logs/setup_20260904T203024_38228/setup.log
+Error: failed to install "edgeR", "limma", "statmod", "yaml"

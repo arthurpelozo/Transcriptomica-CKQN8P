@@ -1,0 +1,15 @@
+"module","direction","n_pathways"
+"other","positive_interaction",58
+"other","negative_interaction",24
+"translation_RNA_ribosome","positive_interaction",14
+"ECM_adhesion_cytoskeleton","negative_interaction",10
+"cell_cycle_DNA_damage","positive_interaction",8
+"proteostasis_autophagy","positive_interaction",8
+"mitochondrial_respiration","positive_interaction",6
+"muscle_contractile","negative_interaction",5
+"TGF_hypoxia_angiogenesis","negative_interaction",3
+"growth_metabolism_MYC","positive_interaction",2
+"cell_cycle_DNA_damage","negative_interaction",1
+"immune_inflammatory","negative_interaction",1
+"ECM_adhesion_cytoskeleton","positive_interaction",1
+"immune_inflammatory","positive_interaction",1

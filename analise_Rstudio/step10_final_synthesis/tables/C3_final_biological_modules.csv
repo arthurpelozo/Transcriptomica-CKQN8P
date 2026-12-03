@@ -1,0 +1,13 @@
+"module","direction","n_nonredundant_clusters","total_original_pathways","collections","representative_pathway","representative_collection","best_conservative_FDR","median_representative_GSEA_NES","median_representative_delta_score","clusters_with_C5_GSEA_support","clusters_with_C5_crossmethod_support"
+"other","lower_in_shBclaf1_DOX",26,49,"Hallmark;Reactome","REACTOME_MET_PROMOTES_CELL_MOTILITY","Reactome",1.5840653816663e-06,-1.78769090969239,-0.0427062499792563,19,9
+"ECM_adhesion_cytoskeleton","lower_in_shBclaf1_DOX",9,24,"Hallmark;KEGG_MEDICUS;Reactome","HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION","Hallmark",1.32297871022818e-11,-2.15555516466084,-0.0846748385852334,9,3
+"other","higher_in_shBclaf1_DOX",8,14,"Hallmark;Reactome","REACTOME_NEDDYLATION","Reactome",0.00898156988044735,1.54126189289031,0.0383411321879081,6,5
+"muscle_contractile","lower_in_shBclaf1_DOX",5,7,"Hallmark;Reactome","REACTOME_MUSCLE_CONTRACTION","Reactome",3.48760479674444e-09,-2.0075828841678,-0.102323554726161,5,5
+"translation_RNA_ribosome","higher_in_shBclaf1_DOX",4,6,"Reactome","REACTOME_TRANSLATION","Reactome",7.65571649410543e-08,1.94461804086577,0.0506527152056799,3,3
+"mitochondrial_respiration","higher_in_shBclaf1_DOX",4,6,"Hallmark;KEGG_MEDICUS;Reactome","REACTOME_AEROBIC_RESPIRATION_AND_RESPIRATORY_ELECTRON_TRANSPORT","Reactome",3.62411436832995e-05,1.76429724463431,0.0429300308748703,4,1
+"growth_metabolism_MYC","lower_in_shBclaf1_DOX",3,4,"Hallmark","HALLMARK_GLYCOLYSIS","Hallmark",6.92236345162419e-05,-1.62153409278657,-0.0243849111519631,2,0
+"growth_metabolism_MYC","higher_in_shBclaf1_DOX",2,2,"Hallmark","HALLMARK_MYC_TARGETS_V1","Hallmark",1.92763272936778e-07,2.04653434778831,0.0736092985435155,2,2
+"TGF_hypoxia_angiogenesis","lower_in_shBclaf1_DOX",2,6,"Hallmark;Reactome","REACTOME_ELASTIC_FIBRE_FORMATION","Reactome",3.62411436832995e-05,-2.05179167172487,-0.0754311341635435,2,1
+"cell_cycle_DNA_damage","higher_in_shBclaf1_DOX",2,3,"Hallmark;Reactome","HALLMARK_E2F_TARGETS","Hallmark",0.00012580733782483,1.82851456352924,0.0436991550670033,1,1
+"immune_inflammatory","lower_in_shBclaf1_DOX",2,3,"Hallmark","HALLMARK_COMPLEMENT","Hallmark",0.0031855374625868,-1.58177307571445,-0.0236539479451433,1,0
+"cell_cycle_DNA_damage","lower_in_shBclaf1_DOX",1,1,"Reactome","REACTOME_INTEGRATION_OF_ENERGY_METABOLISM","Reactome",0.0405971552087133,-1.63003363489717,-0.0476439454205531,1,1

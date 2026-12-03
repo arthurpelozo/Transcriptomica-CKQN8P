@@ -1,0 +1,567 @@
+[
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.34.0+galaxy2",
+    "name": "edgeR",
+    "version": "3.34.0+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.0.1+galaxy2",
+    "name": "featureCounts",
+    "version": "2.0.1+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.36.0+galaxy0",
+    "name": "edgeR",
+    "version": "3.36.0+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.8a+galaxy1",
+    "name": "RNA STAR",
+    "version": "2.7.8a+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.0.3+galaxy1",
+    "name": "featureCounts",
+    "version": "2.0.3+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.10b+galaxy3",
+    "name": "RNA STAR",
+    "version": "2.7.10b+galaxy3"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.0.3+galaxy2",
+    "name": "featureCounts",
+    "version": "2.0.3+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.10b+galaxy4",
+    "name": "RNA STAR",
+    "version": "2.7.10b+galaxy4"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.36.0+galaxy2",
+    "name": "edgeR",
+    "version": "3.36.0+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.36.0+galaxy1",
+    "name": "edgeR",
+    "version": "3.36.0+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.36.0+galaxy3",
+    "name": "edgeR",
+    "version": "3.36.0+galaxy3"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.36.0+galaxy4",
+    "name": "edgeR",
+    "version": "3.36.0+galaxy4"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11a+galaxy0",
+    "name": "RNA STAR",
+    "version": "2.7.11a+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11a+galaxy1",
+    "name": "RNA STAR",
+    "version": "2.7.11a+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.36.0+galaxy5",
+    "name": "edgeR",
+    "version": "3.36.0+galaxy5"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.0.6+galaxy0",
+    "name": "featureCounts",
+    "version": "2.0.6+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.0.8+galaxy0",
+    "name": "featureCounts",
+    "version": "2.0.8+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy0",
+    "name": "featureCounts",
+    "version": "2.1.1+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11b+galaxy0",
+    "name": "RNA STAR",
+    "version": "2.7.11b+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.36.0+galaxy7",
+    "name": "edgeR",
+    "version": "3.36.0+galaxy7"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11b+galaxy1",
+    "name": "RNA STAR",
+    "version": "2.7.11b+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy1",
+    "name": "featureCounts",
+    "version": "2.1.1+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.63",
+    "name": "FastQC",
+    "version": "0.63"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.11+galaxy0",
+    "name": "MultiQC",
+    "version": "1.11+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.73+galaxy0",
+    "name": "FastQC",
+    "version": "0.73+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.11+galaxy1",
+    "name": "MultiQC",
+    "version": "1.11+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy0",
+    "name": "FastQC",
+    "version": "0.74+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "name": "FastQC",
+    "version": "0.74+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.24.1+galaxy0",
+    "name": "MultiQC",
+    "version": "1.24.1+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.27+galaxy0",
+    "name": "MultiQC",
+    "version": "1.27+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.27+galaxy1",
+    "name": "MultiQC",
+    "version": "1.27+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.27+galaxy3",
+    "name": "MultiQC",
+    "version": "1.27+galaxy3"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.27+galaxy4",
+    "name": "MultiQC",
+    "version": "1.27+galaxy4"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.33+galaxy0",
+    "name": "MultiQC",
+    "version": "1.33+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.33+galaxy2",
+    "name": "MultiQC",
+    "version": "1.33+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.33+galaxy3",
+    "name": "MultiQC",
+    "version": "1.33+galaxy3"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.34+galaxy0",
+    "name": "MultiQC",
+    "version": "1.34+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.35+galaxy1",
+    "name": "MultiQC",
+    "version": "1.35+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.35+galaxy2",
+    "name": "MultiQC",
+    "version": "1.35+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.23.2+galaxy0",
+    "name": "fastp",
+    "version": "0.23.2+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.23.4+galaxy0",
+    "name": "fastp",
+    "version": "0.23.4+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/umi_tools_dedup/umi_tools_dedup/1.1.2+galaxy2",
+    "name": "UMI-tools deduplicate",
+    "version": "1.1.2+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.23.4+galaxy1",
+    "name": "fastp",
+    "version": "0.23.4+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/umi_tools_dedup/umi_tools_dedup/1.1.5+galaxy0",
+    "name": "UMI-tools deduplicate",
+    "version": "1.1.5+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/umi_tools_dedup/umi_tools_dedup/1.1.5+galaxy1",
+    "name": "UMI-tools deduplicate",
+    "version": "1.1.5+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.23.4+galaxy2",
+    "name": "fastp",
+    "version": "0.23.4+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.24.0+galaxy3",
+    "name": "fastp",
+    "version": "0.24.0+galaxy3"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.24.0+galaxy4",
+    "name": "fastp",
+    "version": "0.24.0+galaxy4"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/umi_tools_dedup/umi_tools_dedup/1.1.6+galaxy0",
+    "name": "UMI-tools deduplicate",
+    "version": "1.1.6+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.24.1+galaxy0",
+    "name": "fastp",
+    "version": "0.24.1+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.24.3+galaxy0",
+    "name": "fastp",
+    "version": "0.24.3+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.26.0+galaxy0",
+    "name": "fastp",
+    "version": "0.26.0+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.0.0+galaxy0",
+    "name": "fastp",
+    "version": "1.0.0+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.0.1+galaxy0",
+    "name": "fastp",
+    "version": "1.0.1+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.0.1+galaxy1",
+    "name": "fastp",
+    "version": "1.0.1+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.0.1+galaxy2",
+    "name": "fastp",
+    "version": "1.0.1+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.0.1+galaxy3",
+    "name": "fastp",
+    "version": "1.0.1+galaxy3"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.1.0+galaxy0",
+    "name": "fastp",
+    "version": "1.1.0+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.2.0+galaxy0",
+    "name": "fastp",
+    "version": "1.2.0+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.3.1+galaxy0",
+    "name": "fastp",
+    "version": "1.3.1+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.3.2+galaxy0",
+    "name": "fastp",
+    "version": "1.3.2+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.3.3+galaxy0",
+    "name": "fastp",
+    "version": "1.3.3+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.3.5+galaxy0",
+    "name": "fastp",
+    "version": "1.3.5+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.3.6+galaxy0",
+    "name": "fastp",
+    "version": "1.3.6+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.64",
+    "name": "FastQC",
+    "version": "0.64"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.65",
+    "name": "FastQC",
+    "version": "0.65"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.67",
+    "name": "FastQC",
+    "version": "0.67"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/1.4.6.p5",
+    "name": "featureCounts",
+    "version": "1.4.6.p5"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.5.2b-0",
+    "name": "RNA STAR",
+    "version": "2.5.2b-0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.68",
+    "name": "FastQC",
+    "version": "0.68"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.69",
+    "name": "FastQC",
+    "version": "0.69"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/1.6.0.2",
+    "name": "featureCounts",
+    "version": "1.6.0.2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.3.1",
+    "name": "MultiQC",
+    "version": "1.3.1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_infer_experiment/2.6.4",
+    "name": "Infer Experiment",
+    "version": "2.6.4"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_infer_experiment/5.0.1+galaxy2",
+    "name": "Infer Experiment",
+    "version": "5.0.1+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_infer_experiment/5.0.3+galaxy0",
+    "name": "Infer Experiment",
+    "version": "5.0.3+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/1.6.0.3",
+    "name": "featureCounts",
+    "version": "1.6.0.3"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.5.0",
+    "name": "MultiQC",
+    "version": "1.5.0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.72",
+    "name": "FastQC",
+    "version": "0.72"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.6.0b-1",
+    "name": "RNA STAR",
+    "version": "2.6.0b-1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/1.6.0.6",
+    "name": "featureCounts",
+    "version": "1.6.0.6"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.20.7.2",
+    "name": "edgeR",
+    "version": "3.20.7.2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_infer_experiment/2.6.4.1",
+    "name": "Infer Experiment",
+    "version": "2.6.4.1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.6",
+    "name": "MultiQC",
+    "version": "1.6"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/1.6.2",
+    "name": "featureCounts",
+    "version": "1.6.2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/1.6.3+galaxy2",
+    "name": "featureCounts",
+    "version": "1.6.3+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.24.1",
+    "name": "edgeR",
+    "version": "3.24.1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.72+galaxy1",
+    "name": "FastQC",
+    "version": "0.72+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.7",
+    "name": "MultiQC",
+    "version": "1.7"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.24.1+galaxy1",
+    "name": "edgeR",
+    "version": "3.24.1+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/1.6.4+galaxy1",
+    "name": "featureCounts",
+    "version": "1.6.4+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.19.5+galaxy1",
+    "name": "fastp",
+    "version": "0.19.5+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.2b",
+    "name": "RNA STAR",
+    "version": "2.7.2b"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.7.1",
+    "name": "MultiQC",
+    "version": "1.7.1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.20.1+galaxy0",
+    "name": "fastp",
+    "version": "0.20.1+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.8+galaxy0",
+    "name": "MultiQC",
+    "version": "1.8+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/1.6.4+galaxy2",
+    "name": "featureCounts",
+    "version": "1.6.4+galaxy2"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.5b",
+    "name": "RNA STAR",
+    "version": "2.7.5b"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.8+galaxy1",
+    "name": "MultiQC",
+    "version": "1.8+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.71",
+    "name": "FastQC",
+    "version": "0.71"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.9",
+    "name": "MultiQC",
+    "version": "1.9"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.0.1",
+    "name": "featureCounts",
+    "version": "2.0.1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.7a",
+    "name": "RNA STAR",
+    "version": "2.7.7a"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.9+galaxy1",
+    "name": "MultiQC",
+    "version": "1.9+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.8a",
+    "name": "RNA STAR",
+    "version": "2.7.8a"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.34.0",
+    "name": "edgeR",
+    "version": "3.34.0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/edger/edger/3.34.0+galaxy1",
+    "name": "edgeR",
+    "version": "3.34.0+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.0.1+galaxy1",
+    "name": "featureCounts",
+    "version": "2.0.1+galaxy1"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.8a+galaxy0",
+    "name": "RNA STAR",
+    "version": "2.7.8a+galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/enis/interactive_tool_rstudio_bioconductor/interactive_tool_rstudio_bioconductor/4.5.0+3.21",
+    "name": "RStudio",
+    "version": "4.5.0+3.21"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/enis/interactive_tool_rstudio_bioconductor/interactive_tool_rstudio_bioconductor/4.6.0+3.22",
+    "name": "RStudio",
+    "version": "4.6.0+3.22"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/enis/interactive_tool_rstudio_bioconductor/interactive_tool_rstudio_bioconductor/4.6.0+3.22.galaxy0",
+    "name": "RStudio",
+    "version": "4.6.0+3.22.galaxy0"
+  },
+  {
+    "id": "toolshed.g2.bx.psu.edu/repos/enis/interactive_tool_rstudio_bioconductor/interactive_tool_rstudio_bioconductor/4.6.0+3.23.galaxy0",
+    "name": "RStudio",
+    "version": "4.6.0+3.23.galaxy0"
+  }
+]

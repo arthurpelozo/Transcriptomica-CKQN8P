@@ -1,0 +1,5 @@
+coefficient	DOX_in_shCT	shBclaf1_minus_shCT_at_CT	shBclaf1_minus_shCT_at_DOX	DOX_in_shBclaf1	interaction_shBclaf1_minus_shCT_DOX_response
+shCT_CT	-1	-1	0	0	1
+shCT_DOX	1	0	-1	0	-1
+shBclaf1_CT	0	1	0	-1	-1
+shBclaf1_DOX	0	0	1	1	1

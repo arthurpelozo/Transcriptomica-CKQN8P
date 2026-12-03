@@ -1,0 +1,5 @@
+"coefficient","C1_DOX_in_shCT","C2_shBclaf1_vs_shCT_at_CT","C3_shBclaf1_vs_shCT_at_DOX","C4_DOX_in_shBclaf1","C5_interaction"
+"shCT_CT",-1,-1,0,0,1
+"shCT_DOX",1,0,-1,0,-1
+"shBclaf1_CT",0,1,0,-1,-1
+"shBclaf1_DOX",0,0,1,1,1

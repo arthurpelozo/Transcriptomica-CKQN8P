@@ -1,0 +1,12 @@
+parameter	value
+analysis	final mechanistic synthesis
+primary_question	shBclaf1_DOX vs shCT_DOX
+C3_consensus_definition	GSEA FDR<0.05 + ssGSEA FDR<0.05 + concordant direction
+C5_primary_inference	GSEA of formal C5 gene-level interaction ranking
+redundancy_basis	contrast-specific GSEA leading-edge genes
+redundancy_method	Jaccard similarity
+primary_Jaccard_threshold	0.25
+sensitivity_thresholds	0.15;0.25;0.35
+redundancy_clustering	complete-linkage hierarchical clustering
+module_summary_unit	non-redundant pathway cluster
+causal_limitation	construct perfectly confounded with Mycoplasma status; C3 is not pure causal Bclaf1 effect

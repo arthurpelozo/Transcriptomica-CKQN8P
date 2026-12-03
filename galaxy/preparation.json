@@ -1,0 +1,12 @@
+{
+  "extracted_at_utc": "2026-09-07T00:41:16.020782+00:00",
+  "script_sha256": "1c61455df68d64212b4fa6c0d89b4f5ea09d944e01b13200a8e2f33ff14e93d2",
+  "multiqc_path": "Raw_Data/CKQN8P_results/CKQN8P-multiqc-report.html",
+  "multiqc_sha256": "b5a026c4be53a9ee1c390de402ac4ab53f30f859a290833a1a8b287bda922438",
+  "sample_manifest_sha256": "20851b407c2bc0d0f112075c0980dd56d204e504d94c1e259ac7a4e374bd2df2",
+  "strandedness_sample_count": 16,
+  "source_plot": "rseqc_infer_experiment_plot",
+  "unit": "percent",
+  "vendor_only": true,
+  "independent_analysis_performed": false
+}

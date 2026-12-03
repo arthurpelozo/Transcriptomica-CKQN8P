@@ -1,0 +1,46 @@
+experiment: CKQN8P
+species: Rattus norvegicus
+metadata_status: DRAFT_FROM_FILE_LABELS_NOT_REVIEWED
+dox:
+  compound: doxorubicin
+  compound_pt: doxorrubicina
+  compound_confirmation: user_confirmation_2026-09-04
+  concentration: TO_CONFIRM
+  unit: TO_CONFIRM
+  exposure_time: TO_CONFIRM
+  vehicle: TO_CONFIRM
+  role_in_experiment: TO_CONFIRM
+constructs:
+  shCT_sequence: TO_CONFIRM
+  shBclaf1_sequence: TO_CONFIRM
+  vector: TO_CONFIRM
+  induction_system: TO_CONFIRM
+  knockdown_validation: TO_CONFIRM
+  target_transcript_coordinates: TO_CONFIRM
+replicates:
+  biological_independence: TO_CONFIRM
+  paired_across_conditions: TO_CONFIRM
+  batch: TO_CONFIRM
+reference:
+  observed_star_index: rattus_norvegicus_GRCr8_114_ERCC.STAR.index
+  candidate_assembly: GRCr8
+  candidate_ensembl_release: 114
+  fasta_source_and_checksum: reference/validation.json
+  gtf_source_and_checksum: reference/validation.json
+  ercc_reference_source: https://assets.thermofisher.com/TFS-Assets/LSG/manuals/ERCC92.zip
+  prepared_fasta: reference/GRCr8_Ensembl114_ERCC.fa
+  prepared_gtf: reference/GRCr8_Ensembl114_ERCC.gtf
+  prepared_reference_status: PUBLIC_REFERENCE_VALIDATED_AGAINST_VENDOR_DICTIONARIES
+  validation_limits: Names_and_lengths_match_but_vendor_FASTA_nucleotide_identity_not_established
+  umi_observation: nucleotide_suffix_after_underscore_in_QNAME
+  umicollapse_command: TO_CONFIRM
+  featurecounts_command: TO_CONFIRM
+  vendor_empirical_strandedness: galaxy/vendor_benchmark/vendor_strandedness.tsv
+  empirical_strandedness: TO_CONFIRM_INDEPENDENTLY_IN_GALAXY
+  bclaf1_gene_id: TO_CONFIRM
+execution:
+  platform: Galaxy_Main
+  server: https://usegalaxy.org
+  parameters: GALAXY_PARAMETERS.md
+  independent_deduplication_tool: UMI-tools
+  deduplication_change: independent_reconstruction_not_exact_UMIcollapse_reproduction
